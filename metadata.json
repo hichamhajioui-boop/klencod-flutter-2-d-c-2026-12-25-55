@@ -1,0 +1,6 @@
+{
+  "name": "قانوني — افهم حقك، ببساطة",
+  "description": "تطبيق جوال مغربي لتصفح القوانين المغربية، فهمها بلغة بسيطة وبالدارجة، والبحث عن الحقوق والواجبات في مواقف الحياة اليومية.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

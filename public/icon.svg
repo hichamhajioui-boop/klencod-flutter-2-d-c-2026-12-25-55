@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F274D" />
+      <stop offset="100%" stop-color="#08162E" />
+    </linearGradient>
+    <linearGradient id="gold" x1="128" y1="96" x2="384" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6C767" />
+      <stop offset="100%" stop-color="#B89030" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="#D4AF37" stroke-opacity="0.22" stroke-width="3" />
+  <!-- Scales of Justice Emblem -->
+  <path d="M256 112V368" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" />
+  <path d="M184 368H328" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" />
+  <path d="M210 396H302" stroke="url(#gold)" stroke-width="14" stroke-linecap="round" opacity="0.7" />
+  <path d="M138 168H374" stroke="url(#gold)" stroke-width="16" stroke-linecap="round" />
+  <circle cx="256" cy="112" r="14" fill="url(#gold)" />
+  <!-- Left Pan -->
+  <path d="M138 168L104 256H172L138 168Z" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round" fill="none" />
+  <path d="M98 256C98 278.091 115.909 296 138 296C160.091 296 178 278.091 178 256H98Z" fill="url(#gold)" />
+  <!-- Right Pan -->
+  <path d="M374 168L340 256H408L374 168Z" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round" fill="none" />
+  <path d="M334 256C334 278.091 351.909 296 374 296C396.091 296 414 278.091 414 256H334Z" fill="url(#gold)" />
+</svg>

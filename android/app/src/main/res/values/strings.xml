@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قانوني</string>
+    <string name="app_tagline">القانون المغربي بلغة واضحة</string>
+    <string name="default_notification_channel_id">qanouni_law_updates</string>
+    <string name="default_notification_channel_name">تحديثات القوانين المغربية</string>
+    <string name="default_notification_channel_desc">تنبيهات التعديلات الجوهرية والرسمية على القوانين التي تتابعها في تطبيق قانوني.</string>
+    <string name="legal_disclaimer">هذه معلومات قانونية عامة وليست استشارة قانونية فردية</string>
+</resources>

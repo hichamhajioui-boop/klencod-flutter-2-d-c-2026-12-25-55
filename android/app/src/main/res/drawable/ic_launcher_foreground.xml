@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Legal Pillar & Scales of Justice in Gold & Warm Ivory -->
+    <group
+        android:scaleX="0.92"
+        android:scaleY="0.92"
+        android:translateX="4.32"
+        android:translateY="4.32">
+        <!-- Vertical Balance Pillar -->
+        <path
+            android:fillColor="#C8A24A"
+            android:pathData="M52.5,27h3v44h-3z" />
+        <!-- Top Finial Diamond -->
+        <path
+            android:fillColor="#E5C778"
+            android:pathData="M54,22 L58,26 L54,30 L50,26 Z" />
+        <!-- Crossbeam -->
+        <path
+            android:fillColor="#C8A24A"
+            android:pathData="M31,34h46v3h-46z" />
+        <!-- Left Scale Chains -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M34,37 L27,54 M34,37 L41,54"
+            android:strokeColor="#E5C778"
+            android:strokeLineCap="round"
+            android:strokeWidth="1.8" />
+        <!-- Left Scale Pan -->
+        <path
+            android:fillColor="#C8A24A"
+            android:pathData="M25,54 C25,59 29,62 34,62 C39,62 43,59 43,54 Z" />
+        <!-- Right Scale Chains -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M74,37 L67,54 M74,37 L81,54"
+            android:strokeColor="#E5C778"
+            android:strokeLineCap="round"
+            android:strokeWidth="1.8" />
+        <!-- Right Scale Pan -->
+        <path
+            android:fillColor="#C8A24A"
+            android:pathData="M65,54 C65,59 69,62 74,62 C79,62 83,59 83,54 Z" />
+        <!-- Open Code Book Base -->
+        <path
+            android:fillColor="#FBF9F4"
+            android:pathData="M34,74 C40,70 48,70 53,73 L53,83 C48,80 40,80 34,83 Z" />
+        <path
+            android:fillColor="#F0ECE1"
+            android:pathData="M74,74 C68,70 60,70 55,73 L55,83 C60,80 68,80 74,83 Z" />
+        <!-- Pedestal Bar -->
+        <path
+            android:fillColor="#C8A24A"
+            android:pathData="M43,69h22v3h-22z" />
+    </group>
+</vector>

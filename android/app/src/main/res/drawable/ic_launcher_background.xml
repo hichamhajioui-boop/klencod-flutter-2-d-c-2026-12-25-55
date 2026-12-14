@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#FF0E2954"
+                    android:offset="0" />
+                <item
+                    android:color="#FF07152D"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle Moroccan geometric star lattice border accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,10 L65,24 L83,24 L83,42 L97,54 L83,66 L83,84 L65,84 L54,98 L43,84 L25,84 L25,66 L11,54 L25,42 L25,24 L43,24 Z"
+        android:strokeAlpha="0.18"
+        android:strokeColor="#C8A24A"
+        android:strokeWidth="1.2" />
+</vector>

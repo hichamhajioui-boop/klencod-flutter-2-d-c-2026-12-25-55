@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qanouni" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/navy_dark</item>
+        <item name="android:navigationBarColor">@color/navy_dark</item>
+    </style>
+
+    <style name="Theme.Qanouni.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/navy_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.Qanouni</item>
+    </style>
+</resources>

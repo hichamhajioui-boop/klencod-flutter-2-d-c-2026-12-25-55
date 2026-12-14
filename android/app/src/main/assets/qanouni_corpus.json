@@ -1,0 +1,1937 @@
+{
+  "categories": [
+    {
+      "id": "cat_constitution",
+      "name_ar": "الدستور",
+      "name_fr": "Constitution du Royaume",
+      "slug": "constitution",
+      "icon": "ScrollText",
+      "description": "دستور المملكة المغربية لسنة 2011، الحقوق والحريات الأساسية، وتنظيم السلط."
+    },
+    {
+      "id": "cat_civil",
+      "name_ar": "القانون المدني",
+      "name_fr": "Droit civil (DOC)",
+      "slug": "civil",
+      "icon": "BookText",
+      "description": "قانون الالتزامات والعقود، البيع، الإيجار، المسؤولية التقصيرية، والتقادم."
+    },
+    {
+      "id": "cat_penal",
+      "name_ar": "القانون الجنائي",
+      "name_fr": "Droit pénal",
+      "slug": "penal",
+      "icon": "Gavel",
+      "description": "الجرائم والعقوبات الأصلية والإضافية، حماية الأرواح والممتلكات والأمن العام."
+    },
+    {
+      "id": "cat_labor",
+      "name_ar": "قانون الشغل",
+      "name_fr": "Droit du travail",
+      "slug": "labor",
+      "icon": "Briefcase",
+      "description": "عقود العمل، الأجور، الفصل التعسفي، العطل، والتعويضات المهنية."
+    },
+    {
+      "id": "cat_family",
+      "name_ar": "مدونة الأسرة",
+      "name_fr": "Code de la famille",
+      "slug": "family",
+      "icon": "Users",
+      "description": "الزواج، الطلاق والشقاق، النفقة، الحضانة، والحالة المدنية."
+    },
+    {
+      "id": "cat_sanctions",
+      "name_ar": "قانون العقوبات",
+      "name_fr": "Peines alternatives et exécution",
+      "slug": "sanctions",
+      "icon": "ShieldAlert",
+      "description": "قانون العقوبات البديلة (43.22)، العمل لأجل المنفعة العامة، الغرامة اليومية، وتنفيذ العقوبات."
+    },
+    {
+      "id": "cat_civil_proc",
+      "name_ar": "قانون المسطرة المدنية",
+      "name_fr": "Procédure civile",
+      "slug": "civil-procedure",
+      "icon": "Scale",
+      "description": "إجراءات التقاضي المدني، الاختصاص، المقال الافتتاحي، الاستعجال، والتنفيذ."
+    },
+    {
+      "id": "cat_criminal_proc",
+      "name_ar": "قانون المسطرة الجنائية",
+      "name_fr": "Procédure pénale",
+      "slug": "criminal-procedure",
+      "icon": "FileWarning",
+      "description": "الشكاية، الحراسة النظرية، حقوق المشتبه فيه والمحاكمة العادلة والطعون."
+    },
+    {
+      "id": "cat_realestate",
+      "name_ar": "قانون العقار",
+      "name_fr": "Immobilier et baux",
+      "slug": "realestate",
+      "icon": "Building2",
+      "description": "الكراء السكني والمهني، الحقوق العينية، التحفيظ العقاري، والملكية."
+    },
+    {
+      "id": "cat_business",
+      "name_ar": "قانون الشركات",
+      "name_fr": "Sociétés et commerce",
+      "slug": "business",
+      "icon": "Landmark",
+      "description": "تأسيس الشركات، السجل التجاري، الشيكات، وآجال الأداء التجارية."
+    },
+    {
+      "id": "cat_consumer",
+      "name_ar": "قانون حماية المستهلك",
+      "name_fr": "Protection du consommateur",
+      "slug": "consumer",
+      "icon": "ShieldCheck",
+      "description": "ضمان العيوب، الشراء عن بعد، العقود التجارية، والإشهار المضلل."
+    },
+    {
+      "id": "cat_traffic",
+      "name_ar": "قانون المرور",
+      "name_fr": "Code de la route",
+      "slug": "traffic",
+      "icon": "Car",
+      "description": "مدونة السير، نقط رخصة السياقة، الغرامات، وحوادث السير."
+    },
+    {
+      "id": "cat_tax",
+      "name_ar": "الضرائب",
+      "name_fr": "Code général des impôts",
+      "slug": "tax",
+      "icon": "Receipt",
+      "description": "المدونة العامة للضرائب، الضريبة على الدخل (IR)، الشركات (IS)، والقيمة المضافة (TVA)."
+    },
+    {
+      "id": "cat_documents",
+      "name_ar": "الجنسية والوثائق",
+      "name_fr": "Nationalité et documents",
+      "slug": "documents",
+      "icon": "FileBadge",
+      "description": "الجنسية المغربية، البطاقة الوطنية، الحالة المدنية، والوثائق الإدارية."
+    }
+  ],
+  "laws": [
+    {
+      "id": "law_constitution",
+      "title_ar": "دستور المملكة المغربية (2011)",
+      "title_fr": "Constitution du Royaume du Maroc (2011)",
+      "category_id": "cat_constitution",
+      "summary_ar": "القانون الأسمى للمملكة المغربية، يكرس الحريات والحقوق الأساسية للمواطنين والمواطنات، المساواة أمام القانون، قرينة البراءة، وحق الولوج إلى المعلومة والعدالة.",
+      "summary_fr": "Loi suprême du Royaume consacrant les droits fondamentaux, l’égalité devant la loi et l’indépendance de la justice.",
+      "official_reference": "الجريدة الرسمية عدد 5964 مكرر بتاريخ 30 يوليوز 2011 (ظهير 1.11.91)",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/constitution/constitution_2011_Ar.pdf",
+      "publication_date": "2011-07-30",
+      "last_updated_at": "2024-01-15",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_doc_civil",
+      "title_ar": "قانون الالتزامات والعقود (القانون المدني المغربي)",
+      "title_fr": "Dahir des Obligations et des Contrats (DOC)",
+      "category_id": "cat_civil",
+      "summary_ar": "المرجع المدني الأساسي للعقود والديون والبيع والمسؤولية عن الأضرار؛ يحدد متى يكون العقد صحيحاً، المسؤولية التقصيرية عن الضرر، وآجال التقادم.",
+      "summary_fr": "Texte civil fondamental régissant la formation des contrats, la vente, la responsabilité délictuelle et la prescription.",
+      "official_reference": "الجريدة الرسمية عدد 46 بتاريخ 12 شتنبر 1913 (محيّن وفق التعديلات الموطدة)",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Civil.aspx",
+      "publication_date": "1913-09-12",
+      "last_updated_at": "2024-08-20",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_alt_penalties",
+      "title_ar": "قانون العقوبات البديلة (القانون رقم 43.22)",
+      "title_fr": "Loi relative aux peines alternatives (Loi n° 43-22)",
+      "category_id": "cat_sanctions",
+      "summary_ar": "يُحدث نظاماً للعقوبات البديلة عن العقوبات السالبة للحرية قصيرة المدة في الجنح (أقل من 5 سنوات)، ويشمل العمل لأجل المنفعة العامة، المراقبة الإلكترونية، والغرامة اليومية.",
+      "summary_fr": "Institue les peines alternatives à l’emprisonnement : travail d’intérêt général, bracelet électronique et amende journalière.",
+      "official_reference": "الجريدة الرسمية عدد 7328 بتاريخ 22 غشت 2024",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf",
+      "publication_date": "2024-08-22",
+      "last_updated_at": "2025-01-10",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_criminal_proc",
+      "title_ar": "قانون المسطرة الجنائية (القانون رقم 22.01)",
+      "title_fr": "Code de procédure pénale (Loi n° 22-01)",
+      "category_id": "cat_criminal_proc",
+      "summary_ar": "ينظم البحث التمهيدي، مدد الحراسة النظرية، حق المشتبه فيه في الاتصال بمحامٍ وإشعار عائلته، مسطرة الشكايات أمام النيابة العامة، وحقوق الضحايا.",
+      "summary_fr": "Régit la garde à vue, les droits de la défense, le dépôt de plainte auprès du parquet et les garanties du procès équitable.",
+      "official_reference": "الجريدة الرسمية عدد 5078 بتاريخ 30 يناير 2003",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedurePenale.aspx",
+      "publication_date": "2003-01-30",
+      "last_updated_at": "2024-11-05",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_real_rights",
+      "title_ar": "مدونة الحقوق العينية والتحفيظ العقاري (القانون 39.08 و 14.07)",
+      "title_fr": "Code des droits réels et immatriculation foncière (Lois 39-08 / 14-07)",
+      "category_id": "cat_realestate",
+      "summary_ar": "ينظم الملكية العقارية، إلزامية تحرير العقود العقارية في محرر رسمي أو ثابت التاريخ لدى محامٍ مقبول للترافع أمام النقض، والرسم العقاري والرهن.",
+      "summary_fr": "Régit la propriété immobilière, la forme obligatoire des actes de transfert immobilier (art. 4) et la conservation foncière.",
+      "official_reference": "الجريدة الرسمية عدد 5998 بتاريخ 24 نونبر 2011",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_39-08_Ar.pdf",
+      "publication_date": "2011-11-24",
+      "last_updated_at": "2024-04-12",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_tax_cgi",
+      "title_ar": "المدونة العامة للضرائب (المقتضيات الموطدة 2025)",
+      "title_fr": "Code Général des Impôts (CGI 2025)",
+      "category_id": "cat_tax",
+      "summary_ar": "يجمع قواعد الضريبة على الدخل (IR)، الضريبة على الشركات (IS)، الضريبة على القيمة المضافة (TVA)، واجبات التسجيل، وآجال التصريح والطعن الضريبي.",
+      "summary_fr": "Regroupe l’impôt sur le revenu (IR), l’impôt sur les sociétés (IS), la TVA, les droits d’enregistrement et les recours fiscaux.",
+      "official_reference": "الجريدة الرسمية عدد 7362 مكرر - قانون المالية لسنة 2025",
+      "official_source_url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Code-general-des-impots",
+      "publication_date": "2007-01-01",
+      "last_updated_at": "2025-01-01",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_legacy_rental_1980",
+      "title_ar": "القانون القديم رقم 6.79 المتعلق بالكراء السكني (ملغى)",
+      "title_fr": "Ancienne loi n° 6-79 sur les baux d’habitation (Abrogée)",
+      "category_id": "cat_realestate",
+      "summary_ar": "نص تاريخي أُلغي وعوّض بالكامل بالقانون رقم 67.12. يُعرض للأرشفة المرجعية فقط ولا يجوز الاستناد إليه في العقود الجديدة.",
+      "summary_fr": "Texte abrogé et remplacé par la loi n° 67-12 sur les baux à usage d’habitation ou professionnel.",
+      "official_reference": "الجريدة الرسمية عدد 3560 بتاريخ 21 يناير 1981 (أُلغي بالقانون 67.12)",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "publication_date": "1981-01-21",
+      "last_updated_at": "2014-02-28",
+      "status": "repealed",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_labor",
+      "title_ar": "مدونة الشغل (القانون رقم 65.99)",
+      "title_fr": "Code du travail (Loi n° 65-99)",
+      "category_id": "cat_labor",
+      "summary_ar": "ينظم العلاقات بين المشغلين والأجراء في القطاع الخاص، ويحدد شروط التوظيف، الأجر، ساعات العمل، الحماية من الفصل التعسفي، والتعويضات المستحقة.",
+      "summary_fr": "Réglemente les relations individuelles et collectives de travail au Maroc, les salaires, le licenciement abusif et les indemnités.",
+      "official_reference": "الجريدة الرسمية عدد 5167 بتاريخ 8 دجنبر 2003",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_du_travail_Ar.pdf",
+      "publication_date": "2003-12-08",
+      "last_updated_at": "2024-05-15",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_family",
+      "title_ar": "مدونة الأسرة (القانون رقم 70.03)",
+      "title_fr": "Code de la famille - Moudawana (Loi n° 70-03)",
+      "category_id": "cat_family",
+      "summary_ar": "يحدد قواعد الزواج والطلاق والتطليق للشقاق، ويحفظ حقوق الزوجة والأطفال في النفقة والحضانة وصلة الرحم والذمة المالية.",
+      "summary_fr": "Régit le mariage, le divorce pour discorde (chiqaq), la pension alimentaire (nafaqa) et la garde des enfants (hadana).",
+      "official_reference": "الجريدة الرسمية عدد 5184 بتاريخ 5 فبراير 2004",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Famille.aspx",
+      "publication_date": "2004-02-05",
+      "last_updated_at": "2024-03-10",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_lease",
+      "title_ar": "قانون كراء المحلات السكنية والمهنية (القانون رقم 67.12)",
+      "title_fr": "Loi sur les baux à usage d’habitation ou professionnel (Loi n° 67-12)",
+      "category_id": "cat_realestate",
+      "summary_ar": "ينظم العلاقة بين المكري والمكتري في الكراء السكني والمهني، ويحدد شكل العقد المكتوب، سقف الضمانة، مراجعة السومة الكرائية، وشروط الإفراغ.",
+      "summary_fr": "Organise les rapports contractuels entre bailleurs et locataires, le dépôt de garantie, la révision du loyer et la résiliation du bail.",
+      "official_reference": "الجريدة الرسمية عدد 6208 بتاريخ 28 نونبر 2013",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "publication_date": "2013-11-28",
+      "last_updated_at": "2024-06-18",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_civil_proc",
+      "title_ar": "قانون المسطرة المدنية (الظهير رقم 1.74.447)",
+      "title_fr": "Code de procédure civile (Dahir n° 1-74-447)",
+      "category_id": "cat_civil_proc",
+      "summary_ar": "ينظم إجراءات التقاضي أمام المحاكم المغربية في النزاعات المدنية والعقارية ومشاكل الكراء والجوار، وسبل اللجوء إلى القضاء الاستعجالي.",
+      "summary_fr": "Organise les procédures judiciaires civiles, les litiges immobiliers et locatifs, les troubles de voisinage et le référé.",
+      "official_reference": "الجريدة الرسمية عدد 3230 مكرر بتاريخ 30 شتنبر 1974",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "publication_date": "1974-09-30",
+      "last_updated_at": "2024-09-02",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_traffic_code",
+      "title_ar": "مدونة السير على الطرق (القانون رقم 52.05)",
+      "title_fr": "Code de la route (Loi n° 52-05)",
+      "category_id": "cat_traffic",
+      "summary_ar": "ينظم قواعد السياقة والسلامة الطرقية في المغرب، نظام النقط برخصة السياقة، الغرامات التصالحية، المسطرة عند حوادث السير، وحالات توقيف المركبة.",
+      "summary_fr": "Régit le permis à points, les contraventions, les délits routiers, le constat d’accident et l’immobilisation des véhicules.",
+      "official_reference": "الجريدة الرسمية عدد 5824 بتاريخ 25 مارس 2010",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "publication_date": "2010-03-25",
+      "last_updated_at": "2025-01-12",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_penal",
+      "title_ar": "مجموعة القانون الجنائي (الظهير رقم 1.59.413)",
+      "title_fr": "Code pénal marocain (Dahir n° 1-59-413)",
+      "category_id": "cat_penal",
+      "summary_ar": "يحدد الجرائم والعقوبات المطبقة لحماية الأرواح والممتلكات، بما في ذلك حوادث السير الناتجة عن الإهمال، الامتناع عن المساعدة، النصب، والاعتداء على العقار.",
+      "summary_fr": "Définit les infractions et sanctions pénales, incluant les accidents involontaires, l’escroquerie et l’atteinte à la propriété.",
+      "official_reference": "الجريدة الرسمية عدد 2640 مكرر بتاريخ 5 يونيو 1963",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "publication_date": "1963-06-05",
+      "last_updated_at": "2025-01-20",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_consumer",
+      "title_ar": "قانون حماية المستهلك (القانون رقم 31.08)",
+      "title_fr": "Loi sur la protection du consommateur (Loi n° 31-08)",
+      "category_id": "cat_consumer",
+      "summary_ar": "يكرس حقوق المستهلك في الإعلام الواضح، ضمان العيوب الخفية، التراجع عن الشراء عن بعد، والحماية من الشروط التعسفية والإشهار الكاذب.",
+      "summary_fr": "Garantit le droit à l’information, la garantie légale des défauts cachés, le droit de rétractation et la protection contre la publicité trompeuse.",
+      "official_reference": "الجريدة الرسمية عدد 5932 بتاريخ 7 أبريل 2011",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "publication_date": "2011-04-07",
+      "last_updated_at": "2023-11-12",
+      "status": "active",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_nationality",
+      "title_ar": "قانون الجنسية والوثائق والحالة المدنية (الظهير 1.58.250 والقانون 36.21)",
+      "title_fr": "Code de la nationalité et état civil (Dahir n° 1-58-250 / Loi 36-21)",
+      "category_id": "cat_documents",
+      "summary_ar": "ينظم شروط اكتساب الجنسية المغربية من الأب أو الأم، التصريح بالولادات والوفيات، تصحيح أخطاء الحالة المدنية، والبطاقة الوطنية للتعريف الإلكترونية.",
+      "summary_fr": "Régit l’attribution de la nationalité marocaine par filiation, l’état civil, la rectification des actes et la CNIE.",
+      "official_reference": "الجريدة الرسمية عدد 2394 بتاريخ 12 شتنبر 1958 (معدل بالقانون 36.21)",
+      "official_source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Nationalite.aspx",
+      "publication_date": "1958-09-12",
+      "last_updated_at": "2024-04-05",
+      "status": "amended",
+      "language": "ar/fr"
+    },
+    {
+      "id": "law_commerce",
+      "title_ar": "مدونة التجارة وقانون الشركات (القانون 15.95 والقانون 5.96)",
+      "title_fr": "Code de commerce et SARL (Lois n° 15-95 et 5-96)",
+      "category_id": "cat_business",
+      "summary_ar": "ينظم الأعمال التجارية، تأسيس الشركة ذات المسؤولية المحدودة، القيد بالسجل التجاري، قواعد الشيك والأوراق التجارية، وآجال الأداء التجارية.",
+      "summary_fr": "Régit la création de SARL, le registre du commerce (RC), le régime des chèques et les délais de paiement commerciaux.",
+      "official_reference": "الجريدة الرسمية عدد 4418 بتاريخ 3 أكتوبر 1996",
+      "official_source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "publication_date": "1996-10-03",
+      "last_updated_at": "2024-07-10",
+      "status": "amended",
+      "language": "ar/fr"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art_const_6",
+      "law_id": "law_constitution",
+      "section_title": "الباب الأول: أحكام عامة",
+      "article_number": "الفصل 6 و 19",
+      "title": "المساواة أمام القانون وحظر التمييز",
+      "original_text": "القانون هو أسمى تعبير عن إرادة الأمة. والجميع، أشخاصاً ذاتيين واعتباريين، بما فيهم السلطات العمومية، متساوون أمامه، وملزمون بالامتثال له. ويتمتع الرجل والمرأة، على قدم المساواة، بالحقوق والحريات المدنية والسياسية والاقتصادية والاجتماعية والثقافية والبيئية.",
+      "simple_explanation": "جميع المواطنات والمواطنين والإدارات متساوون أمام القانون ولا يوجد أي شخص فوق القانون. كما يضمن الدستور المساواة الكاملة بين الرجل والمرأة في جميع الحقوق.",
+      "darija_explanation": "كلشي متساوي قدام القانون: المواطن العادي، المسؤول، والإدارة. وحتى المرا والراجل عندهم نفس الحقوق والواجبات فالدستور، وما كاين حتى شي حد فوق القانون.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/constitution/constitution_2011_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5964 مكرر - الدستور",
+      "publication_date": "2011-07-30"
+    },
+    {
+      "id": "art_const_23",
+      "law_id": "law_constitution",
+      "section_title": "الباب الثاني: الحريات والحقوق الأساسية",
+      "article_number": "الفصل 23",
+      "title": "ضمانات الاعتقال وقرينة البراءة وحق الدفاع",
+      "original_text": "لا يجوز إلقاء القبض على أي شخص أو اعتقاله أو متابعته أو إدانته، إلا في الحالات وطبقاً للإجراءات التي ينص عليها القانون. يجب إخبار كل شخص تم اعتقاله، على الفور وبكيفية يفهمها، بدواعي اعتقاله وبحقوقه، ومن بينها حقه في التزام الصمت، ويحق له الاستفادة، في أقرب وقت ممكن، من مساعدة قانونية، ومن إمكانية الاتصال بأقربائه.",
+      "simple_explanation": "لا يمكن توقيف أي شخص إلا في الحالات التي يحددها القانون. ولكل موقوف الحق الفوري في معرفة سبب توقيفه بلغة يفهمها، والحق في الصمت، وطلب محامٍ، وإبلاغ عائلته، كما يُعد بريئاً حتى تثبت إدانته بحكم نهائي.",
+      "darija_explanation": "ما يقدر حتى واحد يشدك ولا يعتقلك إلا وفق القانون. وإلا توقف شي حد، خاصو يتخبر ديك الساعة بالسبب وبحقوقو، ومن حقو يسكت حتى يحضر المحامي ديالو، ويعيط لعائلتو. والأصل فالإنسان هو البراءة حتى يتحكم بحكم نهائي.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/constitution/constitution_2011_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5964 مكرر - الدستور",
+      "publication_date": "2011-07-30"
+    },
+    {
+      "id": "art_const_27",
+      "law_id": "law_constitution",
+      "section_title": "الباب الثاني: الحريات والحقوق الأساسية",
+      "article_number": "الفصل 27 و 118",
+      "title": "الحق في الحصول على المعلومات واللجوء إلى القضاء",
+      "original_text": "للمواطنات والمواطنين حق الحصول على المعلومات، الموجودة في حوزة الإدارة العمومية، والمؤسسات المنتخبة، والهيئات المكلفة بمهام المرفق العام. وحق التقاضي مضمون لكل شخص للدفاع عن حقوقه وعن مصالحه التي يحميها القانون، وكل قرار اتُخذ في المجال الإداري، سواء كان تنظيمياً أو فردياً، يُمكن الطعن فيه أمام الهيئة القضائية الإدارية المختصة.",
+      "simple_explanation": "يحق لكل مواطن طلب المعلومات الرسمية من الإدارات وفق الضوابط القانونية، كما يضمن الدستور حق كل متضرر في اللجوء إلى المحكمة والطعن في أي قرار إداري تعسفي.",
+      "darija_explanation": "عندك الحق الدستوري تطلب المعلومة من الإدارات العمومية، ومن حقك الكامل تمشي للمحكمة الإدارية وتطعن فاي قرار إداري ضرك ولا كان فيه تعسف.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/constitution/constitution_2011_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5964 مكرر - الدستور",
+      "publication_date": "2011-07-30"
+    },
+    {
+      "id": "art_doc_230",
+      "law_id": "law_doc_civil",
+      "section_title": "الكتاب الأول: الالتزامات بوجه عام",
+      "article_number": "الفصل 230",
+      "title": "العقد شريعة المتعاقدين",
+      "original_text": "الالتزامات التعاقدية المنشأة على وجه صحيح تقوم مقام القانون بالنسبة إلى منشئيها، ولا يجوز إلغاؤها إلا برضاهما معاً أو في الحالات المنصوص عليها في القانون.",
+      "simple_explanation": "أي عقد قانوني توقع عليه يلزمك ويلزم الطرف الآخر مثل القانون تماماً؛ فلا يجوز لأحد الطرفين تغيير شروطه أو إلغاؤه من تلقاء نفسه دون موافقة الطرف الثاني أو سبب قانوني.",
+      "darija_explanation": "أي كونطرا وقعتي عليها بطريقة صحيحة ولات بحال القانون بينك وبين الطرف الآخر. ما يقدر حتى واحد يبدل الشروط بوحدو ولا يتراجع على هواه بلا اتفاق.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Civil.aspx",
+      "official_reference": "الجريدة الرسمية عدد 46 - قانون الالتزامات والعقود",
+      "publication_date": "1913-09-12"
+    },
+    {
+      "id": "art_doc_77",
+      "law_id": "law_doc_civil",
+      "section_title": "الكتاب الأول: المسؤولية التقصيرية",
+      "article_number": "الفصل 77 و 78",
+      "title": "المسؤولية عن الضرر والتعويض المدني",
+      "original_text": "كل فعل ارتكبه الإنسان عن بينة واختيار، ومن غير أن يسمح له به القانون، فأحدث ضرراً مادياً أو معنوياً للغير، ألزم مرتكبه بتعويض هذا الضرر، إذا ثبت أن ذلك الفعل هو السبب المباشر في حصول الضرر. وكل شخص مسؤول عن الضرر المعنوي أو المادي الذي أحدثه، لا بفعله فقط ولكن بخطئه أيضاً.",
+      "simple_explanation": "كل من تسبب بخطئه أو إهماله في ضرر مادي أو معنوي لغيره يلتزم قانوناً بجبر هذا الضرر ودفع تعويض عادل للمتضرر إذا ثبتت العلاقة بين الخطأ والضرر.",
+      "darija_explanation": "أي واحد دار خطأ ولا إهمال وتسبب ليك فضرر مادي ولا معنوي، القانون كيلزمو يعوضك على داك الضرر إلا ثبتي الخطأ والضرر والعلاقة بيناتهم.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Civil.aspx",
+      "official_reference": "الجريدة الرسمية عدد 46 - قانون الالتزامات والعقود",
+      "publication_date": "1913-09-12"
+    },
+    {
+      "id": "art_doc_387",
+      "law_id": "law_doc_civil",
+      "section_title": "الكتاب الأول: تقادم الديون والالتزامات",
+      "article_number": "الفصل 387 و 388",
+      "title": "التقادم العام للديون والالتزامات المدنية",
+      "original_text": "كل الدعاوى الناشئة عن الالتزام تتقادم بخمس عشرة سنة، فيما عدا الاستثناءات الواردة في القانون. وتنقطع مدة التقادم بكل مطالبة قضائية أو غير قضائية لها تاريخ ثابت تُوجه للمدين.",
+      "simple_explanation": "يسقط حق المطالبة ببعض الديون والالتزامات المدنية بمرور 15 سنة (ما لم ينص القانون على مدة أقصر مثل سنة أو سنتين في بعض المعاملات)، لكن توجيه إنذار رسمي أو رفع دعوى يقطع هذه المدة ويحفظ حقك.",
+      "darija_explanation": "الديون المدنية العادية ما كتسقطش دغيا، الأجل العام هو 15 عام (إلا بعض الحالات الخاصة اللي عندها مدة قل). وباش تحبس هاد المدة وما يضيعش حقك، خاصك تصيفط إنذار رسمي ولا ترفع دعوى.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Civil.aspx",
+      "official_reference": "الجريدة الرسمية عدد 46 - قانون الالتزامات والعقود",
+      "publication_date": "1913-09-12"
+    },
+    {
+      "id": "art_sanct_1",
+      "law_id": "law_alt_penalties",
+      "section_title": "الباب الأول: أنواع العقوبات البديلة وشروطها",
+      "article_number": "الفصل 35-1 و 35-2 (القانون 43.22)",
+      "title": "استبدال الحبس القصير بالعقوبات البديلة",
+      "original_text": "العقوبات البديلة هي العقوبات التي يُحكم بها بديلاً للعقوبات السالبة للحرية في الجنح التي لا تتجاوز العقوبة المحكوم بها من أجلها خمس سنوات حبساً نافذاً، وتشمل: العمل لأجل المنفعة العامة، المراقبة الإلكترونية، تقييد بعض الحقوق أو فرض تدابير رقابية أو علاجية أو تأهيلية، والغرامة اليومية.",
+      "simple_explanation": "يتيح القانون 43.22 للقاضي استبدال عقوبة السجن (في الجنح التي تقل عقوبتها عن 5 سنوات ولا تخص الجرائم الخطيرة المستثناة) بعقوبة بديلة تحفظ اندماج الشخص في المجتمع مثل العمل للمنفعة العامة أو السوار الإلكتروني أو الغرامة اليومية.",
+      "darija_explanation": "هاد القانون الجديد كيعطي للقاضي الإمكانية يبدل الحبس القصير (أقل من 5 سنين فبعض الجنح ما عدا الجرائم الخطيرة) بعقوبات بديلة بحال خدمة لصالح المجتمع فابور، ولا السوار الإلكتروني، ولا غرامة يومية.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 7328 - القانون 43.22",
+      "publication_date": "2024-08-22"
+    },
+    {
+      "id": "art_sanct_14",
+      "law_id": "law_alt_penalties",
+      "section_title": "الباب الثاني: الغرامة اليومية والعمل للمنفعة العامة",
+      "article_number": "الفصل 35-14 و 35-15 (القانون 43.22)",
+      "title": "تحديد الغرامة اليومية وتعويض الضحية",
+      "original_text": "تُحدد المحكمة مبلغ الغرامة اليومية عن كل يوم من المدة الحبسية المحكوم بها بين 100 و 2000 درهم، مع مراعاة الإمكانيات المادية للمحكوم عليه وخطورة الجريمة، ولا يُحكم بالغرامة اليومية إلا بعد الإدلاء بما يفيد وجود صلح أو تنازل صادر عن الضحية أو ذويه أو قيام المحكوم عليه بتعويض أو إصلاح الضرر الناتج عن الجريمة.",
+      "simple_explanation": "لا تُمنح عقوبة الغرامة اليومية بدلاً من الحبس إلا إذا تم تعويض الضحية أو الحصول على تنازل منه، ويتراوح مبلغها بين 100 و2000 درهم عن كل يوم حبس حسب الوضع المالي للشخص.",
+      "darija_explanation": "باش يستافد الشخص من الغرامة اليومية فبلاصة الحبس (ما بين 100 و 2000 درهم لليوم على حساب دخلو)، خاصو ضروري يكون خلّص الضحية ولا جاب تنازل وصلح معاه.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 7328 - القانون 43.22",
+      "publication_date": "2024-08-22"
+    },
+    {
+      "id": "art_cpp_40",
+      "law_id": "law_criminal_proc",
+      "section_title": "الباب الأول: النيابة العامة وتقديم الشكايات",
+      "article_number": "المادة 40 و 49",
+      "title": "تقديم الشكاية لدى وكيل الملك وحماية المشتكي",
+      "original_text": "يتلقى وكيل الملك المحاضر والشكايات والوشايات ويتخذ بشأنها ما يراه ملائماً، ويباشر إجراءات البحث في الجرائم ويسهر على احترام حقوق الدفاع والضحايا. ولكل متضرر الحق في التقدم بشكاية مكتوبة أو رقمية، والانتصاب كمطالب بالحق المدني للحصول على التعويض.",
+      "simple_explanation": "عند تعرضك لاعتداء أو نصب أو سرقة، تتقدم بشكاية لدى وكيل الملك بالمحكمة الابتدائية (أو الوكيل العام في الجنايات) مرفقة بالأدلة، ولك الحق في متابعة مآل الشكاية والمطالبة بالتعويض المدني.",
+      "darija_explanation": "إلا تعرضتي لشي جريمة بحال النصب ولا التهديد ولا السرقة، كتحط شكاية مكتوبة عند وكيل الملك فالمحكمة ومعاها الأدلة اللي عندك، ومن حقك تعرف فين وصل البحث وتطالب بالتعويض.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedurePenale.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5078 - المسطرة الجنائية",
+      "publication_date": "2003-01-30"
+    },
+    {
+      "id": "art_cpp_66",
+      "law_id": "law_criminal_proc",
+      "section_title": "الباب الثاني: البحث التمهيدي والحراسة النظرية",
+      "article_number": "المادة 66 و 67",
+      "title": "مدد الحراسة النظرية وحقوق الشخص الموضوع رهنها",
+      "original_text": "تستغرق مدة الحراسة النظرية في الجنح والجنايات العادية 48 ساعة، ويمكن تمديدها بإذن كتابي من النيابة العامة لمرة واحدة لمدة 24 ساعة. ويجب على ضابط الشرطة القضائية إخبار الشخص الموضوع تحت الحراسة النظرية فوراً بحقه في التزام الصمت، وفي الاتصال بمحامٍ، وبإشعار أحد أقاربه.",
+      "simple_explanation": "المدة العادية للحراسة النظرية عند الشرطة أو الدرك هي 48 ساعة (قابلة للتمديد 24 ساعة فقط بإذن النيابة العامة)، مع إلزامية إخبار الموقوف فوراً بحقه في الصمت والاتصال بمحامٍ وإبلاغ عائلته.",
+      "darija_explanation": "فالحالات العادية، لاكارطافو (الحراسة النظرية) ما كتفوتش 48 ساعة وتقدر تزاد غير 24 ساعة بإذن وكيل الملك. والموقوف من حقو يلتزم الصمت، ويطلب محامي، ويتعلمو عائلتو فوراً.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedurePenale.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5078 - المسطرة الجنائية",
+      "publication_date": "2003-01-30"
+    },
+    {
+      "id": "art_real_4",
+      "law_id": "law_real_rights",
+      "section_title": "الباب الأول: توثيق التصرفات العقارية",
+      "article_number": "المادة 4 من القانون 39.08",
+      "title": "بطلان البيع العرفي للعقار وإلزامية المحرر الرسمي",
+      "original_text": "يجب أن تحرر، تحت طائلة البطلان، جميع التصرفات المتعلقة بنقل الملكية أو بإنشاء الحقوق العينية الأخرى أو نقلها أو تعديلها أو إسقاطها بموجب محرر رسمي، أو بمحرر ثابت التاريخ يتم تحريره من طرف محامٍ مقبول للترافع أمام محكمة النقض.",
+      "simple_explanation": "لشراء أو بيع عقار (شقة، أرض، منزل) بشكل قانوني، يُمنع الاعتماد على ورقة عرفية بسيطة؛ يجب كتابة العقد لدى موثق أو عدول أو محامٍ مقبول للترافع أمام محكمة النقض، وإلا كان البيع باطلاً.",
+      "darija_explanation": "إلا بغيتي تشري ولا تبيع دار ولا بقعة أرضية، ممنوع دير غي ورقة بيناتكم فالمقاطعة، حيت القانون كيعتبرها باطلة! ضروري العقد يتكتب عند موثق (نوطير) ولا عدول ولا محامي مقبول لدى محكمة النقض، ويتقيد فالمحافظة العقارية.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_39-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5998 - مدونة الحقوق العينية",
+      "publication_date": "2011-11-24"
+    },
+    {
+      "id": "art_real_2",
+      "law_id": "law_real_rights",
+      "section_title": "الباب الأول: حجية الرسم العقاري",
+      "article_number": "المادة 2 و 62 (التحفيظ العقاري)",
+      "title": "حجية التقييد في الرسم العقاري (التيتر)",
+      "original_text": "إن الرسم العقاري وما يشتمل عليه من تقييدات تابعة لإنشائه يحفظ الحق الذي ينص عليه ما دام لم يُبطل أو يُشطب عليه أو يُغير، ولا يمكن في أي حال التمسك بمرور الزمن لإبطال حق مسجل بالرسم العقاري.",
+      "simple_explanation": "التسجيل بالمحافظة العقارية (التحفيظ / التيتر) يمنحك حماية قوية لملكيتك؛ تأكد دائماً قبل شراء أي عقار من استخراج شهادة الملكية من المحافظة للتأكد من عدم وجود رهون أو حجوزات.",
+      "darija_explanation": "التيتر فالمحافظة العقارية هو اللي كيضمن الملكية ديالك مزيان. وقبل ما تشري شي عقار، ضروري تجبد شهادة الملكية الحديثة من المحافظة العقارية باش تتأكد بلي ما كاين لا رهن لا حجز لا مشكل.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_39-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5998 - مدونة الحقوق العينية",
+      "publication_date": "2011-11-24"
+    },
+    {
+      "id": "art_tax_ir",
+      "law_id": "law_tax_cgi",
+      "section_title": "الكتاب الأول: الضريبة على الدخل (IR)",
+      "article_number": "المادة 73 (تعديل قانون المالية 2025)",
+      "title": "الجدول المحيّن للضريبة على الدخل والإعفاء إلى 40.000 درهم",
+      "original_text": "يُعفى من الضريبة على الدخل الجزء السنوي من الدخل الصافي الذي لا يتجاوز 40.000 درهم سنوياً، وتُطبق شرائح تصاعدية تبدأ من 10% وتنخفض الشريحة العليا إلى 37% وفق مقتضيات قانون المالية لسنة 2025 لتحسين القدرة الشرائية للأجراء والمتقاعدين.",
+      "simple_explanation": "وفق التعديل الجديد لسنة 2025، أصبحت المداخيل السنوية الصافية إلى حدود 40.000 درهم معفاة من الضريبة على الدخل (بدلاً من 30.000 درهم سابقاً)، مع تخفيض نسب الشرائح الضريبية على الأجور.",
+      "darija_explanation": "من سنة 2025، القانون الضريبي الجديد وسّع الإعفاء من الضريبة على الدخل (IR): أي دخل سنوي صافي قل من 40.000 درهم (تقريباً 3.333 درهم فالشهر فما فوق حسب الاقتطاعات) ما كيخلصش IR، والنسب الفوقانية نقصات باش يتزاد الأجر الصافي.",
+      "source_url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Code-general-des-impots",
+      "official_reference": "الجريدة الرسمية عدد 7362 مكرر - قانون المالية 2025",
+      "publication_date": "2025-01-01"
+    },
+    {
+      "id": "art_tax_tva",
+      "law_id": "law_tax_cgi",
+      "section_title": "الكتاب الأول: الضريبة على القيمة المضافة والتظلم",
+      "article_number": "المادة 235 من المدونة العامة للضرائب",
+      "title": "حق التظلم والشكاية أمام إدارة الضرائب",
+      "original_text": "يجوز للخاضعين للضريبة الذين ينازعون في مجموع أو بعض مبلغ الضرائب والواجبات المفروضة عليهم أن يوجهوا مطالباتهم إلى المدير العام للضرائب أو الشخص المفوض من لدنه داخل أجل الستة أشهر الموالية للشهر الذي يقع فيه صدور أمر بالتحصيل أو الأداء.",
+      "simple_explanation": "إذا توصّلت بضريبة تظن أن فيها خطأ في الحساب أو التقدير، يحق لك تقديم طلب تظلم كتابي إلى المديرية العامة للضرائب داخل أجل 6 أشهر مع إرفاق الوثائق المثبتة قبل اللجوء للمحكمة الإدارية.",
+      "darija_explanation": "إلا جاتك شي ضريبة غالطة ولا فيها مبالغة، عندك الحق تحط شكاية إدارية عند إدارة الضرائب فظرف 6 شهور باش يراجعوها ليك، وإلا ما جاوبوش ولا رفضو، عندك الحق تمشي للمحكمة الإدارية.",
+      "source_url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Code-general-des-impots",
+      "official_reference": "الجريدة الرسمية - المدونة العامة للضرائب",
+      "publication_date": "2007-01-01"
+    },
+    {
+      "id": "art_legacy_679",
+      "law_id": "law_legacy_rental_1980",
+      "section_title": "نص ملغى — للأرشفة التاريخية فقط",
+      "article_number": "المادة 1 (ملغاة بالقانون 67.12)",
+      "title": "نطاق القانون الملغى 6.79 الخاص بالكراء السكني",
+      "original_text": "تم نسخ وتعويض جميع مقتضيات الظهير رقم 1.80.315 الصادر في 25 دجنبر 1980 بتنفيذ القانون رقم 6.79 بموجب المادة 73 من القانون رقم 67.12 المتعلق بتنظيم العلاقات التعاقدية بين المكري والمكتري للمحلات المعدة للسكنى أو للاستعمال المهني.",
+      "simple_explanation": "تنبيه: هذا القانون ملغى بالكامل ولا يُعمل به في النزاعات والعقود الحالية؛ النص الساري حالياً هو القانون رقم 67.12 الموجود في تبويب «قانون العقار».",
+      "darija_explanation": "تنبيه مهم: هاد القانون القديم راه تّلغى وما بقاش خدام دابا. القانون اللي خدام حالياً فمشاكل الكراء هو القانون رقم 67.12.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 6208 (المادة 73 الناسخة للقانون 6.79)",
+      "publication_date": "2013-11-28"
+    },
+    {
+      "id": "art_labor_35",
+      "law_id": "law_labor",
+      "section_title": "الكتاب الأول: إنهاء عقد الشغل والفصل التأديبي",
+      "article_number": "المادة 35 و 62",
+      "title": "منع الفصل التعسفي وإلزامية مسطرة الاستماع",
+      "original_text": "يمنع فصل الأجير دون مبرر مقبول، ما لم يكن مرتبطاً بكفاءته أو بسلوكه أو تحتمه ضرورة سير المقاولة. وقبل فصل الأجير، يجب أن تتاح له فرصة الدفاع عن نفسه بالاستماع إليه من طرف المشغل أو من ينوب عنه بحضور مندوب الأجراء أو الممثل النقابي الذي يختاره الأجير بنفسه، وذلك داخل أجل لا يتعدى ثمانية أيام من تاريخ التبين من الفعل المنسوب إليه، ويحرر محضر في الموضوع.",
+      "simple_explanation": "لا يحق للمشغل طردك من العمل بشكل مفاجئ دون سبب مشروع. حتى في حالة وجود خطأ، يفرض القانون على المشغل استدعاءك لجلسة استماع بحضور مندوب الأجراء خلال 8 أيام لتقديم دفاعك، وتحرير محضر بذلك، وإلا اعتُبر الطرد فصلاً تعسفياً.",
+      "darija_explanation": "ما عندوش الباترون الحق يجري عليك من الخدمة هكاك بدون سبب معقول. وحتى إلى وقع شي خطأ، القانون كيفرض عليه يدير معاك جلسة استماع قبل ما يفصلك، وبحضور مندوب الأجراء أو ممثل نقابي، ويكتبو محضر. إلا نقز هاد المرحلة وطردك نيشان، كيتسمى فصل تعسفي وتقدر تاخد حقك بالتعويض.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_du_travail_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5167 - مدونة الشغل",
+      "publication_date": "2003-12-08"
+    },
+    {
+      "id": "art_labor_41",
+      "law_id": "law_labor",
+      "section_title": "الكتاب الأول: إنهاء عقد الشغل والفصل التأديبي",
+      "article_number": "المادة 41 و 53",
+      "title": "التعويض عن الفصل التعسفي والضرر",
+      "original_text": "يمكن للأجير الذي فُصل عن شغله فصلاً تعسفياً اللجوء إلى مسطرة الصلح التمهيدي لدى مفتش الشغل أو رفع دعوى أمام المحكمة المختصة للمطالبة بالتعويض عن الضرر وعن الفصل وعن أجل الإخطار. ويحدد التعويض عن الضرر على أساس أجر شهر ونصف عن كل سنة عمل أو جزء من السنة على أن لا يتعدى سقف 36 شهراً.",
+      "simple_explanation": "إذا ثبت أن فصلك عن العمل كان تعسفياً، تستحق ثلاثة تعويضات رئيسية: تعويض عن الفصل حسب سنوات الأقدمية، تعويض عن مهلة الإخطار إذا لم يتم إعلامك مسبقاً، وتعويض عن الضرر يساوي شهر ونصف من الأجر عن كل سنة عمل (بحد أقصى 36 شهراً).",
+      "darija_explanation": "إلا ثبت بلي تّطردتي ظلماً، عندك الحق فـ 3 ديال التعويضات: تعويض على الأقدمية (الفصل)، وتعويض على الإخبار المسبق إلا ما علموكش قبل، وزايدون تعويض على الضرر اللي هو شهر ونص ديال الخلصة على كل عام خدمتي فيه، حتى لسقف 36 شهر. وبدا بمفتش الشغل للصلح قبل المحكمة.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_du_travail_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5167 - مدونة الشغل",
+      "publication_date": "2003-12-08"
+    },
+    {
+      "id": "art_labor_362",
+      "law_id": "law_labor",
+      "section_title": "الكتاب الثاني: الأجر وحماية مستحقات الأجير",
+      "article_number": "المادة 362 و 363",
+      "title": "آجال أداء الأجر والحماية من تأخر الراتب",
+      "original_text": "يجب أن تؤدى الأجور على الأقل مرتين في الشهر تفصل بينهما مدة أقصاها ستة عشر يوماً بالنسبة إلى العمال، وتؤدى على الأقل مرة في الشهر بالنسبة إلى المستخدمين. ويعتبر التأخير غير المبرر في أداء الأجر إخلالاً جسيماً بالتزامات المشغل يبرر تدخل مفتش الشغل ويجيز للأجير اللجوء للقضاء للمطالبة بمستحقاته مع الفوائد القانونية.",
+      "simple_explanation": "يلزم القانون المشغل بدفع راتبك الشهري في وقته المحدد (مرة في الشهر على الأقل للمستخدمين، ومرتين في الشهر للعمال). تأخر الأجر دون عذر يُعد إخلالاً قانونياً يتيح لك تقديم شكاية لدى مفتش الشغل أو رفع دعوى استعجالية لاستخلاص راتبك.",
+      "darija_explanation": "الخلصة ديالك خاصها تخلص فالوقت القانوني ديالها، ماشي على خاطر الباترون. إلا تعطل عليك الراتب بلا سبب، القانون واقف معاك: سير عند مفتش الشغل دير شكاية، وإلا ما تحلش المشكل، تقدر تطالب بفلوسك فالمحكمة مع احتساب الضرر.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_du_travail_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5167 - مدونة الشغل",
+      "publication_date": "2003-12-08"
+    },
+    {
+      "id": "art_labor_72",
+      "law_id": "law_labor",
+      "section_title": "الكتاب الأول: إنهاء عقد الشغل والفصل التأديبي",
+      "article_number": "المادة 72",
+      "title": "شهادة الشغل عند انتهاء العقد",
+      "original_text": "يجب على المشغل، عند انتهاء عقد الشغل، تحت طائلة أداء تعويض، أن يسلم الأجير شهادة شغل داخل أجل أقصاه ثمانية أيام، تقتصر فقط على ذكر تاريخ التحاق الأجير بالمقاولة وتاريخ مغادرته لها ومناصب الشغل التي شغلها.",
+      "simple_explanation": "عند انتهاء عملك لأي سبب كان، يجب على المشغل أن يسلمك شهادة عمل في ظرف 8 أيام كحد أقصى، تتضمن تواريخ العمل والمهام فقط دون أي تعليق سلبي، وإلا استحققت تعويضاً.",
+      "darija_explanation": "ملي تسالي الخدمة مع الشركة، خاصهم يعطيوك شهادة العمل فـ 8 أيام على الأكثر. وما خصهمش يكتبو فيها شي حاجة خايبة، غير فوقاش بديتي وفوقاش خرجتي وشنو كنتي كتخدم. إلا رفضو يعطيوهالك، تقدر تطالب بتعويض.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_du_travail_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5167 - مدونة الشغل",
+      "publication_date": "2003-12-08"
+    },
+    {
+      "id": "art_family_94",
+      "law_id": "law_family",
+      "section_title": "الكتاب الثاني: انحلال ميثاق الزوجية والشقاق",
+      "article_number": "المادة 94 و 97",
+      "title": "التطليق للشقاق وحقوق الزوجين",
+      "original_text": "إذا طلب الزوجان أو أحدهما من المحكمة حل نزاع بينهما يخاف منه الشقاق، وجب عليها أن تقوم بكل المحاولات لإصلاح ذات البين. وفي حالة تعذر الإصلاح واستمرار الشقاق، تحكم المحكمة بالتطليق وبالمستحقات المالية المترتبة عنه مع مراعاة مسؤولية كل من الزوجين عن سبب الفراق في تقدير التعويض.",
+      "simple_explanation": "يمكن للزوجة أو الزوج طلب التطليق للشقاق عند تعذر استمرار الحياة الزوجية. تحاول المحكمة الصلح أولاً، وإذا استمر الخلاف تحكم بالتطليق داخل أجل أقصاه 6 أشهر، وتحدد المستحقات المالية حسب درجة مسؤولية كل طرف.",
+      "darija_explanation": "إلا ما بقاش التفاهم فالحياة الزوجية، سواء المرا أو الراجل يقدرو يطلبو الطلاق للشقاق فالمحكمة. القاضي كيحاول الصلح بيناتهم فالأول، وإلا ما صلحوش كيحكم بالطلاق داخل 6 شهور، وكيعطي الحقوق المادية على حساب شكون اللي تسبب فالمشكل.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Famille.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5184 - مدونة الأسرة",
+      "publication_date": "2004-02-05"
+    },
+    {
+      "id": "art_family_84",
+      "law_id": "law_family",
+      "section_title": "الكتاب الثاني: انحلال ميثاق الزوجية والشقاق",
+      "article_number": "المادة 84",
+      "title": "مستحقات الزوجة عند الطلاق",
+      "original_text": "تشمل مستحقات الزوجة: الصداق المؤخر إن وجد، ونفقة العدة، والمتعة التي يراعى في تقديرها فترة الزواج والوضعية المالية للزوج، وأسباب الطلاق، ومدى تعسف الزوج في توقيعه. وتستحق الزوجة السكنى أثناء العدة في بيت الزوجية أو في سكن ملائم.",
+      "simple_explanation": "عند الطلاق، تشمل الحقوق المالية للزوجة: ما تبقى من الصداق (إن وجد)، نفقة فترة العدة والسكن خلالها، وتعويض المتعة الذي يقدره القاضي حسب مدة الزواج ودخل الزوج وظروف الطلاق.",
+      "darija_explanation": "فاش كيوقع الطلاق، المرا عندها حق فثلاثة حوايج أساسية: الصداق اللي باقي إلا كان، والنفقة والسكن ففترة العدة، والمتعة اللي كيقدرها القاضي على حساب شحال دازو ديال السنين والقدرة المالية ديال الزوج.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Famille.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5184 - مدونة الأسرة",
+      "publication_date": "2004-02-05"
+    },
+    {
+      "id": "art_family_166",
+      "law_id": "law_family",
+      "section_title": "الكتاب الثالث: الحضانة والنفقة وحقوق الطفل",
+      "article_number": "المادة 166 و 171",
+      "title": "أولوية الحضانة ومصلحة الطفل",
+      "original_text": "تستمر الحضانة إلى بلوغ سن الرشد القانوني للذكر والأنثى على حد سواء. وتخول الحضانة للأم، ثم للأب، ثم لأم الأم، فإن تعذر ذلك فللمحكمة أن تقرر بناء على ما لديها من قرائن لصالح رعاية المحضون إسناد الحضانة لأحد الأقارب الأكثر أهلية، مع مراعاة مصلحة المحضون وتوفير السكن اللائق.",
+      "simple_explanation": "تستمر الحضانة حتى يبلغ الطفل 18 سنة، وتكون الأولوية فيها للأم أولاً، ثم للأب، ثم لأم الأم. ويبقى المعيار الأساسي لدى المحكمة في جميع القرارات هو المصلحة الفضلى للطفل، وللطرف غير الحاضن حق الزيارة.",
+      "darija_explanation": "الحضانة ديال الدري ولا البنت كتستمر حتى يكملو 18 عام. والأولوية ديما كتكون للأم هي اللولة، ومن بعد الأب، ومن بعد جدة من جهة الأم. والمحكمة ديما كتقلب على مصلحة الوليد قبل كلشي، والطرف الآخر كيبقى عندو حق الزيارة.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Famille.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5184 - مدونة الأسرة",
+      "publication_date": "2004-02-05"
+    },
+    {
+      "id": "art_family_189",
+      "law_id": "law_family",
+      "section_title": "الكتاب الثالث: الحضانة والنفقة وحقوق الطفل",
+      "article_number": "المادة 189 و 190",
+      "title": "النفقة ومشتملاتها للأطفال والزوجة",
+      "original_text": "تشمل النفقة الغذاء والكسوة والعلاج وما يعتبر من الضروريات والتعليم للأولاد، مع مراعاة التوسط ودخل الملزم بالنفقة وحال مستحقها ومستوى الأسعار. وتبت المحكمة في قضايا النفقة في أجل أقصاه شهر واحد.",
+      "simple_explanation": "تشمل النفقة الأكل، اللباس، التطبيب، السكن، وتعليم الأبناء، وتُحدد حسب دخل الأب واحتياجات الأطفال ومستوى المعيشة. ويلزم القانون المحكمة بالبت في طلبات النفقة بسرعة (في أجل أقصاه شهر).",
+      "darija_explanation": "النفقة ماشي غير الماكلة بوحدها، راها كتشمل الماكلة واللباس والدوا والمدرسة والسكن للدراري. القاضي كيحكم فيها دغيا فظرف ما كيفوتش شهر، وكيحسبها على حساب المدخول ديال الأب واحتياجات الوليدات.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Famille.aspx",
+      "official_reference": "الجريدة الرسمية عدد 5184 - مدونة الأسرة",
+      "publication_date": "2004-02-05"
+    },
+    {
+      "id": "art_lease_3",
+      "law_id": "law_lease",
+      "section_title": "الباب الأول: إبرام عقد الكراء والضمانة",
+      "article_number": "المادة 3 و 20",
+      "title": "إلزامية كتابة عقد الكراء وسقف الضمانة",
+      "original_text": "يُبرم عقد الكراء وجوباً بمحرر كتابي ثابت التاريخ يتضمن أسماء الأطراف، وتعيين المحل، والغرض المخصص له، ومبلغ الوجيبة الكرائية. ولا يجوز أن يتجاوز مبلغ الضمانة المودعة من طرف المكتري ما يعادل وجيبة شهرين من الكراء، ويجب إرجاعه خلال أجل أقصاه شهر من تاريخ إخلاء المحل.",
+      "simple_explanation": "يفرض القانون 67.12 كتابة عقد كراء مصادق على توقيعه، ولا يحق للمكري طلب ضمانة (تسبيق) تتجاوز واجب شهرين من الكراء، ويلتزم برد الضمانة خلال شهر من تسليم المفاتيح إذا لم توجد أضرار أو ديون كرائية.",
+      "darija_explanation": "القانون كيفرض يكون عقد الكراء مكتوب ومليغالي. ومول الدار ما عندوش الحق يطلب منك تسبيق (ضمانة) كثر من كراء شهرين. وملي تخوي الدار وتسلم السوارت بلا ما تخسر والو، خاصو يرد ليك الضمانة فظرف شهر.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 6208 - القانون 67.12",
+      "publication_date": "2013-11-28"
+    },
+    {
+      "id": "art_lease_13",
+      "law_id": "law_lease",
+      "section_title": "الباب الثاني: التزامات المكري والمكتري والصيانة",
+      "article_number": "المادة 13 و 14",
+      "title": "الالتزام بالصيانة الكبرى وتوصيل الكراء",
+      "original_text": "يلتزم المكري بتسليم المحل في حالة صالحة للاستعمال، والقيام بالإصلاحات الكبرى اللازمة لصيانة البناء والأسطح والأنابيب الرئيسية، ويلتزم بتسليم وصل أداء مكتوب مقابل كل دفعة كراء. ولا يتحمل المكتري سوى الإصلاحات البسيطة الناتجة عن الاستعمال العادي.",
+      "simple_explanation": "الإصلاحات الكبرى للهيكل أو القنوات الرئيسية هي من واجب صاحب العقار، بينما يتحمل المكتري الصيانة البسيطة اليومية فقط. كما يلتزم المكري بتسليمك توصيل كراء عن كل شهر مدفوع.",
+      "darija_explanation": "الإصلاحات الكبيرة فالسكن (بحال السطح، القوادس الكبيرة، الحيطان) على حساب مول الدار، أما الحوايج البسيطة ديال الاستعمال اليومي فعلى الكاري. وضروري تاخد توصيل (روسي) مكتوب كل شهر باش تثبت الخلاص.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 6208 - القانون 67.12",
+      "publication_date": "2013-11-28"
+    },
+    {
+      "id": "art_lease_31",
+      "law_id": "law_lease",
+      "section_title": "الباب الثالث: مراجعة الوجيبة الكرائية والإفراغ",
+      "article_number": "المادة 31 و 34",
+      "title": "ضوابط الزيادة في الكراء كل ثلاث سنوات",
+      "original_text": "لا يجوز الاتفاق على الزيادة في الوجيبة الكرائية إلا بعد مرور ثلاث سنوات على الأقل من تاريخ إبرام العقد أو من تاريخ آخر مراجعة، وبنسبة لا تتجاوز 8 في المائة بالنسبة للمحلات المعدة للسكنى و10 في المائة بالنسبة للمحلات المعدة للاستعمال المهني.",
+      "simple_explanation": "لا يمكن لصاحب المنزل رفع ثمن الكراء كل سنة بشكل عشوائي؛ القانون يسمح بالزيادة مرة واحدة فقط كل 3 سنوات، وبسقف أقصى لا يتعدى 8% للكراء السكني و10% للكراء المهني.",
+      "darija_explanation": "مول الدار ما يقدرش يزيد عليك فالكراء كل عام على هواه. القانون كيسمح بالزيادة غير مرة وحدة كل 3 سنين، وما خاصهاش تفوت 8% بالنسبة للسكن و10% بالنسبة للمحل المهني.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 6208 - القانون 67.12",
+      "publication_date": "2013-11-28"
+    },
+    {
+      "id": "art_lease_45",
+      "law_id": "law_lease",
+      "section_title": "الباب الثالث: مراجعة الوجيبة الكرائية والإفراغ",
+      "article_number": "المادة 45 و 56",
+      "title": "شروط توجيه الإنذار بالإفراغ والتعويض",
+      "original_text": "يجب على المكري الذي يرغب في إنهاء عقد الكراء لسبب قانوني (كالاحتياج الشخصي للسكن أو الهدم وإعادة البناء أو التماطل) أن يوجه إشعاراً بالإفراغ للمكتري يتضمن السبب والأجل القانوني الذي لا يقل عن شهرين، ولا يصح الإفراغ إلا بتصحيحه أمام المحكمة.",
+      "simple_explanation": "لا يحق للمكري إخراجك بمجرد كلام شفهي؛ يجب عليه توجيه إشعار رسمي بالإفراغ عبر مفوض قضائي يوضح السبب القانوني (مثل الاحتياج الشخصي أو التماطل)، ولا يتم الإفراغ فعلياً إلا بحكم قضائي، مع حق المكتري في التعويض في حالات الاحتياج.",
+      "darija_explanation": "ما يقدرش مول الدار يخرجك غي بهضرة فموية؛ خاصو يصيفط ليك إنذار رسمي على يد مفوض قضائي فيه السبب القانوني (بحال التماطل ولا باغي يسكن هو أو ولادو)، وخاص المحكمة هي اللي تصدق على الإفراغ، وفحالة الاحتياج يقدر يكون عندك تعويض.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 6208 - القانون 67.12",
+      "publication_date": "2013-11-28"
+    },
+    {
+      "id": "art_civil_20",
+      "law_id": "law_civil_proc",
+      "section_title": "القسم الأول: الاختصاص ورفع الدعوى المدنية",
+      "article_number": "الفصل 18 و 20",
+      "title": "الاختصاص في منازعات الكراء والعقار والمطالبات المالية",
+      "original_text": "تختص المحاكم الابتدائية بالنظر في جميع القضايا المدنية وقضايا الأسرة والتجارية والإدارية التي لم يُسند الاختصاص فيها لجهة قضائية أخرى، وتشمل الدعاوى المتعلقة بعقود الكراء السكني والمهني، وأداء الوجيبة الكرائية، ومراجعة السومة، وفسخ عقد الكراء والإفراغ وفق الضوابط القانونية.",
+      "simple_explanation": "تُعرض النزاعات المتعلقة بالكراء (مثل تأخر الكراء، الإفراغ، أو استرجاع مبلغ الضمان) على المحكمة الابتدائية بمكان وجود العقار. ويشترط القانون توجيه إنذار رسمي عبر مفوض قضائي قبل المطالبة بالإفراغ أو الفسخ في أغلب الحالات.",
+      "darija_explanation": "أي مشكل ديال الكراء (سواء كنتي مول الدار ولا كاري، فحالة التأخير فالخلاص ولا الإفراغ ولا الضمانة) كيتحل عند المحكمة الابتدائية ديال البلاصة فين كاين السكنى. والقاعدة العامة هي أنه قبل ما ترفع دعوى الإفراغ خاصك تصيفط إنذار رسمي عن طريق مفوض قضائي.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "official_reference": "الجريدة الرسمية عدد 3230 مكرر - المسطرة المدنية",
+      "publication_date": "1974-09-30"
+    },
+    {
+      "id": "art_civil_149",
+      "law_id": "law_civil_proc",
+      "section_title": "القسم الرابع: قضاء المستعجلات والأوامر الفورية",
+      "article_number": "الفصل 149",
+      "title": "قضاء المستعجلات في الأضرار الحالة ومشاكل الكراء والجوار",
+      "original_text": "يختص رئيس المحكمة الابتدائية وحده بالبت بصفته قاضياً للمستعجلات كلما توفر عنصر الاستعجال في الصعوبات المتعلقة بتنفيذ حكم أو سند قابل للتنفيذ، أو لوضع حد لتعدٍ واضح أو ضرر حالٍ يهدد السكان أو الجوار أو العقار دون المساس بجوهر الحق.",
+      "simple_explanation": "في الحالات المستعجلة التي لا تحتمل الانتظار (مثل تسرب مياه خطير من شقة الجار، إغلاق ممر مشترك، أو قطع الماء والكهرباء عن المكتري لإجباره على الخروج)، يمكن اللجوء إلى رئيس المحكمة الابتدائية كقاضي مستعجلات لإصدار أمر فوري برفع الضرر.",
+      "darija_explanation": "إلا وقع ليك شي ضرر مستعجل بحال الجار كيقطر عليك الما وخاسر لك الحيوط، ولا مول الدار قطع عليك الما والضو باش يخرجك، تقدر تمشي دير مقال استعجالي عند رئيس المحكمة باش يأمر بحل المشكل بسرعة بلا ما تسنى الدعوى الطويلة.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "official_reference": "الجريدة الرسمية عدد 3230 مكرر - المسطرة المدنية",
+      "publication_date": "1974-09-30"
+    },
+    {
+      "id": "art_civil_31",
+      "law_id": "law_civil_proc",
+      "section_title": "القسم الأول: الاختصاص ورفع الدعوى المدنية",
+      "article_number": "الفصل 31 و 32",
+      "title": "شروط رفع الدعوى والمقال الافتتاحي",
+      "original_text": "ترفع الدعوى إلى المحكمة الابتدائية بمقال مكتوب موقع عليه من طرف المدعي أو وكيله، أو بتصريح يدلي به المدعي شخصياً ويحرر به أحد أعوان كتابة الضبط المحلفين محضراً يوقع عليه المدعي. ويجب أن يتضمن المقال الأسماء العائلية والشخصية والصفة والموطن وموضوع الدعوى والوقائع والوسائل المثارة وتُرفق به المستندات المثبتة.",
+      "simple_explanation": "للمطالبة بحقك أمام المحكمة الابتدائية في النزاعات المدنية أو الكرائية أو الجوار، تقدم مقالاً مكتوباً مرفقاً بالوثائق المثبتة (عقد الكراء، وصولات، محضر معاينة...) أو تصرح بشكواك لكتابة الضبط التي تحرر لك محضراً.",
+      "darija_explanation": "باش ترفع دعوى فالمحكمة الابتدائية على حقك، خاصك تقدم طلب مكتوب (مقال) فيه المعلومات ديالك وديال الخصم وشنو واقع، وترفق معاه الوثائق (بحال عقد الكراء، التوصيلات، محضر مفوض قضائي ولا صور موثقة).",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "official_reference": "الجريدة الرسمية عدد 3230 مكرر - المسطرة المدنية",
+      "publication_date": "1974-09-30"
+    },
+    {
+      "id": "art_civil_neighbor",
+      "law_id": "law_civil_proc",
+      "section_title": "القسم الثاني: إجراءات التحقيق والخبرة والمعاينة",
+      "article_number": "الفصل 55 و 59 (المعاينة والخبرة في مضار الجوار)",
+      "title": "إثبات ضرر الجوار وطلب الخبرة القضائية",
+      "original_text": "يجوز للمحكمة بناء على طلب الأطراف أو تلقائياً أن تأمر قبل البت في الموضوع بإجراء خبرة أو وقوف على عين المكان أو معاينة بواسطة مفوض قضائي أو خبير مختص للتحقق من وجود مضار الجوار غير المألوفة كالضجيج المستمر أو الروائح أو الأضرار المادية بالعقار، وللمتضرر المطالبة برفع الضرر والتعويض.",
+      "simple_explanation": "إذا تسبب لك الجار في ضرر غير عادي يتجاوز المضايقات اليومية البسيطة (مثل ضجيج ليلي متواصل، أضرار بناء، أو تسربات)، يحق لك طلب معاينة عبر مفوض قضائي أو خبرة قضائية لإثبات الضرر والمطالبة بإزالته وبالتعويض.",
+      "darija_explanation": "إلا كان عندك مشكل مع الجار بحال الصداع بالليل ديما، ولا تسرب الما، ولا بنى شي حاجة ضراتك، القانون كيعطيك الحق تجيب مفوض قضائي يدير معاينة ولا تطلب من المحكمة تصيفط خبير، ومن بعد تحكم ليك برفع الضرر والتعويض.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "official_reference": "الجريدة الرسمية عدد 3230 مكرر - المسطرة المدنية",
+      "publication_date": "1974-09-30"
+    },
+    {
+      "id": "art_traffic_99",
+      "law_id": "law_traffic_code",
+      "section_title": "الكتاب الأول: رخصة السياقة ونظام النقط",
+      "article_number": "المادة 99 و 100",
+      "title": "نظام النقط برخصة السياقة واسترجاعها",
+      "original_text": "تُخصص لرخصة السياقة رصيد من ثلاثين نقطة (وعشرون نقطة خلال الفترة الاختبارية). يتم خصم النقط تلقائياً بعد صيرورة المخالفة أو الجنحة نهائية، ويمكن للسائق استرجاع أربع نقط إذا خضع لدورة تكوينية في السلامة الطرقية أو استرجاع رصيده كاملاً إذا لم يرتكب مخالفات لمدة ثلاث سنوات.",
+      "simple_explanation": "تحتوي رخصة السياقة المغربية على 30 نقطة (و20 نقطة للسائقين الجدد). عند ارتكاب مخالفات تُخصم نقاط محددة، لكن يمكنك استرجاع 4 نقط عبر دورة تكوينية معتمدة أو استعادة الرصيد تدريجياً مع الالتزام بالقانون.",
+      "darija_explanation": "البيرمي فيه 30 نقطة (و20 نقطة للناس اللي عاد خداوه فالفترة الاختبارية). كل مخالفة كتنقص ليك نقط على حساب خطورتها، ولكن تقدر ترجع 4 ديال النقط إلا درتي تكوين فالسلامة الطرقية ولا ترجع النقط إلا بقيتي بلا مخالفات.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5824 - مدونة السير",
+      "publication_date": "2010-03-25"
+    },
+    {
+      "id": "art_traffic_184",
+      "law_id": "law_traffic_code",
+      "section_title": "الكتاب الثالث: المخالفات والغرامات والمسطرة",
+      "article_number": "المادة 184 و 219",
+      "title": "الغرامات التصالحية والاعتراض على المخالفة",
+      "original_text": "يمكن لمرتكب المخالفة أداء الغرامة التصالحية والجزافية فوراً أو داخل أجل خمسة عشر يوماً للاستفادة من تخفيض مبلغها، وفي حالة المنازعة في المخالفة، يحق له عدم الأداء الفوري وطلب إحالة المحضر على المحكمة المختصة مع تدوين ملاحظاته.",
+      "simple_explanation": "عند تحرير مخالفة سير، يمكنك دفع الغرامة فوراً أو خلال 15 يوماً بقيمة مخفضة، وإذا رأيت أنك غير مخطئ فمن حقك التمسك بالطعن وطلب إحالة المحضر على المحكمة دون أن تُجبر على الأداء الفوري.",
+      "darija_explanation": "ملي كيدير لك البوليسي أو الدرك بروصي، إلا خلصتيه ديك الساعة ولا فـ 15 يوم اللولة كينقص الثمن. ولكن إلا حسيتي براسك مظلوم وما درتي والو، من حقك ترفض الخلاص وتطلب يمشي المحضر للمحكمة وتدافع على راسك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5824 - مدونة السير",
+      "publication_date": "2010-03-25"
+    },
+    {
+      "id": "art_traffic_137",
+      "law_id": "law_traffic_code",
+      "section_title": "الكتاب الثاني: حوادث السير والتأمين والمحجز",
+      "article_number": "المادة 137 و 138",
+      "title": "الإجراءات الإلزامية عند وقوع حادثة سير",
+      "original_text": "يجب على كل سائق متورط في حادثة سير التوقف فوراً بمكان الحادثة، وتقديم المساعدة للمصابين عند الاقتضاء، وعدم تغيير معالم الحادثة أو الفرار، وإشعار مصالح الأمن الوطني أو الدرك الملكي في الحوادث الجسمانية أو تحرير المعاينة الودية في الحوادث المادية البسيطة.",
+      "simple_explanation": "عند وقوع حادثة سير، يجب التوقف فوراً وتأمين المكان. إذا كانت هناك إصابات بدنية يُمنع تحريك المركبات قبل حضور الشرطة أو الدرك لتحرير محضر رسمي، أما الحوادث المادية البسيطة فيكفي فيها تحرير المعاينة الودية (Constat) بدقة.",
+      "darija_explanation": "إلا وقعت حادثة سير، ضروري توقف وما تهربش. إلا كان شي واحد مجروح ولا مضرور، عيط للبوليس أو الجدارمية والإسعاف وما تبدلش بلاصة الطوموبيل. وإلا كان غير الحديد وما كاين حتى جريح، عمرو الكونسطا (المعاينة الودية) بعناية.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5824 - مدونة السير",
+      "publication_date": "2010-03-25"
+    },
+    {
+      "id": "art_traffic_102",
+      "law_id": "law_traffic_code",
+      "section_title": "الكتاب الثاني: حوادث السير والتأمين والمحجز",
+      "article_number": "المادة 102 و 111",
+      "title": "إلزامية التأمين وحالات إيداع المركبة بالمحجز",
+      "original_text": "يُمنع سير أي مركبة ذات محرك على الطريق العمومي دون شهادة تأمين سارية المفعول تغطي المسؤولية المدنية، ودون فحص تقني سارٍ بالنسبة للمركبات الخاضعة له. ويترتب عن انعدام التأمين توقيف المركبة وإيداعها بالمحجز مع غرامة مالية.",
+      "simple_explanation": "يجب التوفر دائماً على تأمين ساري المفعول وفحص تقني سارٍ للسيارة، لأن انعدام التأمين يؤدي قانوناً إلى حجز المركبة في المحجز البلدي ومتابعة السائق بغرامة مالية، فضلاً عن تحمله شخصياً لتعويضات الحوادث.",
+      "darija_explanation": "الطموبيل خاص ديما يكون عندها لاسيرونس واللافيزيت فالوقت. إلا شدوك بلا تامين، كيحطو الطوموبيل فالفوريان وتخلص خطية كبيرة، وزايدون إلا درتي كسيدة بلا تأمين كتخلص التعويضات من جيبك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5824 - مدونة السير",
+      "publication_date": "2010-03-25"
+    },
+    {
+      "id": "art_penal_432",
+      "law_id": "law_penal",
+      "section_title": "الباب السابع: الجنايات والجنح ضد الأشخاص",
+      "article_number": "الفصل 432 و 433",
+      "title": "المسؤولية عن الإصابات غير العمدية في حوادث السير",
+      "original_text": "من ارتكب، بعدم تبصره أو عدم احتياطه أو عدم انتباهه أو إهماله أو عدم مراعاته النظم أو القوانين، قتلاً غير عمدي أو تسبب فيه عن غير قصد، يعاقب بالحبس وبغرامة مالية. وإذا نتج عن الإهمال أو عدم مراعاة قانون السير عجز عن الأشغال الشخصية تفوق مدته ستة أيام، تطبّق عقوبة الجرح الخطأ مع إلزامية جبر الضرر المدني.",
+      "simple_explanation": "في حوادث السير التي يقع فيها جرح أو أذى بسبب قلة الانتباه أو عدم احترام قانون السير، تترتب مسؤولية جنائية على السائق المخطئ، إضافة إلى حق المتضرر في الحصول على محضر المعاينة (الدرك أو الشرطة) والتعويض عبر شركة التأمين أو القضاء.",
+      "darija_explanation": "إلا تعرضتي لحادثة سير وتجرحتي بسبب تهور ولا عدم انتباه شي سائق، القانون كيحمي حقك: خاص ضروري تعيط للشرطة ولا الدرك يديرو المعاينة (الكونسطا/المحضر)، وتاخد شهادة طبية باش تثبت الضرر وتاخد تعويضك من التأمين ولا المحكمة.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "official_reference": "الجريدة الرسمية عدد 2640 مكرر - القانون الجنائي",
+      "publication_date": "1963-06-05"
+    },
+    {
+      "id": "art_penal_431",
+      "law_id": "law_penal",
+      "section_title": "الباب السابع: الجنايات والجنح ضد الأشخاص",
+      "article_number": "الفصل 431",
+      "title": "جريمة الفرار والامتناع عن مساعدة المصاب",
+      "original_text": "من أمسك عمداً عن تقديم مساعدة لشخص في خطر، رغم أنه كان يستطيع أن يقدم تلك المساعدة إما بتدخله الشخصي وإما بطلب الإغاثة، دون تعريض نفسه أو غيره لأي خطر، يعاقب بالحبس من ثلاثة أشهر إلى خمس سنوات وبغرامة مالية.",
+      "simple_explanation": "يمنع القانون ترك شخص مصاب في حالة خطر دون مساعدته أو طلب الإسعاف له (كما في حالة الهروب بعد حادثة سير)، ويعاقب على ذلك بالحبس والغرامة.",
+      "darija_explanation": "ممنوع تماماً شي حد يضرب شي واحد فحادثة سير ويهرب، ولا يخلي شي حد فخطر بلا ما يعتقو ولا يعيط للإسعاف. هادي جريمة كيعاقب عليها القانون بالحبس والغرامة.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "official_reference": "الجريدة الرسمية عدد 2640 مكرر - القانون الجنائي",
+      "publication_date": "1963-06-05"
+    },
+    {
+      "id": "art_penal_540",
+      "law_id": "law_penal",
+      "section_title": "الباب التاسع: الجنايات والجنح المتعلقة بالأموال والعقار",
+      "article_number": "الفصل 540",
+      "title": "جريمة النصب والاحتيال في المعاملات",
+      "original_text": "يعد مرتكباً لجريمة النصب، ويعاقب بالحبس من سنة إلى خمس سنوات وغرامة مالية، كل من استعمل الاحتيال ليوقع شخصاً في الغلط بتأكيدات خادعة أو إخفاء وقائع صحيحة أو استغلال ماكر لخطأ وقع فيه غيره، ويدفعه بذلك إلى أعمال تمس مصالحه أو مصالح الغير المالية.",
+      "simple_explanation": "إذا خدعك شخص باستعمال طرق احتيالية أو وعود كاذبة للاستيلاء على مالك (مثلاً في بيع وهمي أو وساطة مزيفة)، يمكنك تقديم شكاية لدى وكيل الملك لمتابعته بتهمة النصب واسترجاع حقوقك.",
+      "darija_explanation": "إلا شي حد ضحك عليك باستعمال الكذوب ولا الوثائق المزورة باش يديلك فلوسك، هادا كيتسمى النصب. تقدر تحط شكاية عند وكيل الملك ولا الشرطة القضائية بالأدلة والرسائل اللي عندك باش يتتابع وترجع حقك.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "official_reference": "الجريدة الرسمية عدد 2640 مكرر - القانون الجنائي",
+      "publication_date": "1963-06-05"
+    },
+    {
+      "id": "art_penal_570",
+      "law_id": "law_penal",
+      "section_title": "الباب التاسع: الجنايات والجنح المتعلقة بالأموال والعقار",
+      "article_number": "الفصل 570",
+      "title": "حماية حيازة العقار ومنع الترامي",
+      "original_text": "يعاقب بالحبس من شهر إلى ستة أشهر وغرامة من انتزع عقاراً من حيازة غيره خلسة أو بالتدليس. فإذا وقع انتزاع الحيازة ليلاً أو باستعمال العنف أو التهديد أو التسلق أو الكسر أو بواسطة أشخاص متعددين، كانت العقوبة أشد.",
+      "simple_explanation": "يحمي القانون حيازتك القانونية للعقار أو المسكن؛ فلا يجوز لأي شخص (حتى لو ادعى الملكية أو كان مكرياً) الدخول عنوة أو تغيير الأقفال أو طردك بالقوة دون حكم قضائي.",
+      "darija_explanation": "حتى واحد ما عندو الحق يقتحم دارك ولا يبدل القفل ديال المحل ولا يخرجك من الكراء بالقوة ولا التهديد. أي تغيير بالقوة بلا حكم ديال المحكمة كيتعتبر تعدي على الحيازة وكيعاقب عليه القانون.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "official_reference": "الجريدة الرسمية عدد 2640 مكرر - القانون الجنائي",
+      "publication_date": "1963-06-05"
+    },
+    {
+      "id": "art_consumer_65",
+      "law_id": "law_consumer",
+      "section_title": "القسم الخامس: الضمان القانوني للعيوب الخفية",
+      "article_number": "المادة 65",
+      "title": "الضمان القانوني للعيوب الخفية في المنتوج",
+      "original_text": "تطبق على عقود بيع السلع أو المنتوجات للمستهلكين أحكام الضمان القانوني للعيوب الخفية المنصوص عليها في قانون الالتزامات والعقود. ويُمنح المستهلك الحق في استبدال المنتوج المعيب أو إصلاحه دون تكلفة أو استرجاع الثمن في حالة وجود عيب ينقص من قيمته أو يجعله غير صالح للاستعمال المعد له.",
+      "simple_explanation": "إذا اشتريت منتجاً وظهر فيه عيب مخفي يجعله لا يعمل كما يجب، يحق لك قانوناً مطالبة البائع بإصلاحه مجاناً أو استبداله بمنتج سليم أو استرجاع أموالك كاملة، مع الاحتفاظ بفاتورة الشراء.",
+      "darija_explanation": "إلا شريتي شي حاجة (تلفازة، تيليفون، أداة...) ولقيتي فيها عيب ما بانش ليك فالبيع ومبقاتش خدامة مزيان، القانون كيعطيك الحق ترجع عند البائع وتطلب منو إما يصلحها فابور، ولا يبدلها ليك، ولا يرد ليك فلوسك. غير احتفظ ديما بالفاتورة ولا الوصل.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5932 - القانون 31.08",
+      "publication_date": "2011-04-07"
+    },
+    {
+      "id": "art_consumer_36",
+      "law_id": "law_consumer",
+      "section_title": "القسم الرابع: الممارسات التجارية والعقود عن بعد",
+      "article_number": "المادة 36 و 37",
+      "title": "حق التراجع خلال 7 أيام في الشراء عن بعد",
+      "original_text": "للمستهلك أجل سبعة أيام كاملة لممارسة حقه في التراجع عند إبرام عقد البيع عن بعد، دون الحاجة إلى تبرير ذلك أو دفع غرامة، باستثناء مصاريف الإرجاع عند الاقتضاء. ويسري هذا الأجل ابتداء من تاريخ تسلم السلعة أو قبول العرض بالنسبة للخدمات.",
+      "simple_explanation": "عند الشراء عبر الإنترنت أو الهاتف (البيع عن بُعد)، يمنحك القانون مهلة 7 أيام من تاريخ تسلم السلعة للتراجع عن الشراء وإرجاع المنتج واسترداد المبلغ المدفوع دون غرامة أو تبرير.",
+      "darija_explanation": "فاش كتشري شي حاجة أونلاين (من الإنترنت ولا عبر الهاتف)، عندك الحق قانونياً ترجعها فظرف 7 أيام من نهار توصلك، وبلا ما تحتاج تعطي حتى شي تبرير وبلا غرامة، والبائع خاصو يرد ليك فلوسك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5932 - القانون 31.08",
+      "publication_date": "2011-04-07"
+    },
+    {
+      "id": "art_consumer_3",
+      "law_id": "law_consumer",
+      "section_title": "القسم الثاني: إعلام المستهلك وحماية اختياراته",
+      "article_number": "المادة 3 و 5",
+      "title": "الحق في الإعلام بالثمن والمميزات قبل الشراء",
+      "original_text": "يجب على كل مورد أن يمكّن المستهلك بأي وسيلة ملائمة من معرفة المميزات الأساسية للمنتوج أو السلعة أو الخدمة، وأن يعلن بشكل واضح ومقروء عن الثمن الإجمالي بالدرهم شاملاً جميع الرسوم والضرائب، وكذا شروط البيع والضمان قبل إبرام العقد.",
+      "simple_explanation": "يلزم القانون كل تاجر أو مقدم خدمة بإخبارك بوضوح بالمواصفات الأساسية للمنتج وبالثمن النهائي شامل الضرائب قبل أن تشتري، ويمنع فرض رسوم خفية أو إضافية لم يتم إعلامك بها مسبقاً.",
+      "darija_explanation": "أي بائع خاصو يكتب ليك الثمن النهائي واضح بالدرهم ومعاه الضرائب والمصاريف، ويشرح ليك المواصفات الحقيقية ديال السلعة قبل ما تشري. ما عندوش الحق يزيد عليك مصاريف مخبية بعد الشراء.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5932 - القانون 31.08",
+      "publication_date": "2011-04-07"
+    },
+    {
+      "id": "art_consumer_21",
+      "law_id": "law_consumer",
+      "section_title": "القسم الرابع: الممارسات التجارية والعقود عن بعد",
+      "article_number": "المادة 21",
+      "title": "منع الإشهار الكاذب أو المضلل",
+      "original_text": "يمنع كل إشهار يتضمن بأي شكل من الأشكال ادعاء أو بياناً أو عرضاً كاذباً أو من شأنه أن يوقع المستهلك في الغلط حول وجود السلع أو طبيعتها أو تركيبها أو خصائصها الجوهرية أو ثمنها أو شروط بيعها.",
+      "simple_explanation": "يحظر القانون الإعلانات الكاذبة التي تخدع المستهلك بشأن جودة المنتج أو ثمنه الحقيقي أو نتائجه. في هذه الحالة يمكنك التبليغ لدى مصالح حماية المستهلك أو جمعيات المستهلك.",
+      "darija_explanation": "ممنوع الإشهار الكاذب اللي كيبيع ليك الوهم ولا كيبدل الثمن والحقيقة ديال المنتوج. إلا لقيتي إشهار كاذب وتضررتي منو، تقدر تبلغ بيه المصالح المختصة ولا جمعية حماية المستهلك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 5932 - القانون 31.08",
+      "publication_date": "2011-04-07"
+    },
+    {
+      "id": "art_nat_6",
+      "law_id": "law_nationality",
+      "section_title": "الباب الأول: الجنسية المغربية الأصلية",
+      "article_number": "الفصل 6 من قانون الجنسية",
+      "title": "الجنسية المغربية عن طريق الأب أو الأم المغربية",
+      "original_text": "يعتبر مغربياً الولد المولود من أب مغربي أو أم مغربية، وتثبت له الجنسية المغربية كجنسية أصلية بقوة القانون دون اشتراط مكان الولادة، مع تخويله الحق في استخراج الوثائق الوطنية وتسجيله في الحالة المدنية.",
+      "simple_explanation": "يتمتع الطفل المولود لأب مغربي أو لأم مغربية بالجنسية المغربية الأصلية مباشرة بقوة القانون، سواء ولد داخل المغرب أو خارجه، وله كامل الحق في التسجيل بالحالة المدنية والحصول على البطاقة الوطنية وجواز السفر.",
+      "darija_explanation": "أي ولد ولا بنت تزادو من أب مغربي ولا أم مغربية كياخدو الجنسية المغربية نيشان بقوة القانون، سواء تزادو فالمغرب ولا برا، ومن حقهم يتقيدو فالحالة المدنية وياخدو لاكارط ناسيونال والباسبور.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Nationalite.aspx",
+      "official_reference": "الجريدة الرسمية عدد 2394 - قانون الجنسية المغربية",
+      "publication_date": "1958-09-12"
+    },
+    {
+      "id": "art_nat_civil_16",
+      "law_id": "law_nationality",
+      "section_title": "الباب الثاني: الحالة المدنية والبطاقة الوطنية",
+      "article_number": "المادة 16 و 24 من قانون الحالة المدنية 36.21",
+      "title": "التصريح بالولادة والأجل القانوني للتسجيل",
+      "original_text": "يجب التصريح بالولادة لدى ضابط الحالة المدنية لمكان الولادة داخل أجل ثلاثين يوماً من تاريخ وقوعها من طرف الأب أو الأم أو الأقربين. وفي حالة فوات هذا الأجل، لا يتم التقييد إلا بمقتضى حكم قضائي تصريحي صادر عن المحكمة الابتدائية.",
+      "simple_explanation": "يلزم القانون بالتصريح بالمولود الجديد في مكتب الحالة المدنية داخل أجل 30 يوماً من الولادة للحصول على رسم الولادة والدفتر العائلي. وإذا مرّ الأجل دون تصريح، يتطلب الأمر استصدار حكم قضائي بتصريح بالولادة.",
+      "darija_explanation": "ملي كيتزاد مولود جديد، خاص التصريح بيه فالحالة المدنية فظرف 30 يوم اللولة باش يتقيد ويخرجلو عقد الازدياد. إلا فات هاد الأجل، خاص ضروري حكم من المحكمة الابتدائية باش يتقيد.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Nationalite.aspx",
+      "official_reference": "الجريدة الرسمية - القانون رقم 36.21 المتعلق بالحالة المدنية",
+      "publication_date": "2021-07-26"
+    },
+    {
+      "id": "art_nat_civil_34",
+      "law_id": "law_nationality",
+      "section_title": "الباب الثاني: الحالة المدنية والبطاقة الوطنية",
+      "article_number": "المادة 34 و 36 من قانون الحالة المدنية",
+      "title": "تصحيح الأخطاء المادية في وثائق الحالة المدنية",
+      "original_text": "إذا وقع خطأ مادي محض في كتابة الاسم أو التاريخ أو الجنس أو البيانات المسجلة برسم الحالة المدنية، يرفع المعني بالأمر طلباً إلى وكيل الملك لإصلاح الخطأ المادي، أما الأخطاء الجوهرية فتتم تسويتها عبر حكم صادر عن رئيس المحكمة الابتدائية.",
+      "simple_explanation": "إذا اكتشفت خطأ إملائياً أو رقمياً بسيطاً في عقد الازدياد أو الحالة المدنية، يمكنك تقديم طلب لدى وكيل الملك لتصحيحه إدارياً، بينما الأخطاء الجوهرية في النسب أو التاريخ الحقيقي فتُصحح بحكم قضائي.",
+      "darija_explanation": "إلا لقيتي شي غلط فالحروف ولا الأرقام فعقد الازدياد ولا الدفتر العائلي، تقدر تحط طلب عند وكيل الملك باش يتصحح الغلط المادي بلا تعقيد، وإلا كان الغلط كبير كيمس الهوية كيتحل بحكم من المحكمة.",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Nationalite.aspx",
+      "official_reference": "الجريدة الرسمية - القانون رقم 36.21 المتعلق بالحالة المدنية",
+      "publication_date": "2021-07-26"
+    },
+    {
+      "id": "art_nat_cnie",
+      "law_id": "law_nationality",
+      "section_title": "الباب الثاني: الحالة المدنية والبطاقة الوطنية",
+      "article_number": "المادة 1 و 2 من قانون البطاقة الوطنية 04.20",
+      "title": "إلزامية البطاقة الوطنية للتعريف الإلكترونية وتجديدها",
+      "original_text": "تُعد البطاقة الوطنية للتعريف الإلكترونية وثيقة رسمية تثبت هوية حاملها وجنسيته المغربية. وتُمنح إجبارياً لكل مواطن بلغ ست عشرة سنة شمسية كاملة، ويمكن منحها للقاصرين بطلب من النائب الشرعي، وتُجدد عند انتهاء صلاحيتها أو تغيير المعطيات الشخصية.",
+      "simple_explanation": "البطاقة الوطنية للتعريف الإلكترونية إجبارية عند بلوغ 16 سنة، وتُثبت الهوية والجنسية وتغني في أغلب المعاملات عن الإدلاء بعقد الازدياد وشهادة السكنى وشهادة الحياة، مع إمكانية استخراجها للقاصرين.",
+      "darija_explanation": "لاكارط ناسيونال إجبارية من سن 16 عام (وتقدر تديرها حتى للصغار إلا بغى ولي الأمر). وراها كافية باش تثبت الهوية والجنسية ديالك وبزاف ديال الإدارات ما بقاوش كيطلبو معها شهادة السكنى ولا عقد الازدياد.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_04-20_Ar.pdf",
+      "official_reference": "الجريدة الرسمية - القانون رقم 04.20 المتعلق بالبطاقة الوطنية",
+      "publication_date": "2020-08-10"
+    },
+    {
+      "id": "art_comm_sarl",
+      "law_id": "law_commerce",
+      "section_title": "الكتاب الأول: الشركات التجارية والسجل التجاري",
+      "article_number": "المادة 44 و 46 من القانون 5.96 / السجل التجاري",
+      "title": "تأسيس الشركة ذات المسؤولية المحدودة والقيد بالسجل التجاري",
+      "original_text": "تتكون الشركة ذات المسؤولية المحدودة من شخص واحد أو أكثر لا يتحملون الخسائر إلا في حدود حصصهم. ويجب تقييد الشركة في السجل التجاري داخل أجل ثلاثة أشهر من تأسيسها لاكتساب الشخصية المعنوية، مع تحديد الرأسمال بحرية بين الشركاء في النظام الأساسي.",
+      "simple_explanation": "يمكنك تأسيس شركة ذات مسؤولية محدودة (SARL) بمفردك (شريك وحيد) أو مع شركاء دون حد أدنى إلزامي للرأسمال، وتبقى مسؤوليتك المالية محدودة في قيمة مساهمتك في الشركة، مع إلزامية التسجيل في السجل التجاري.",
+      "darija_explanation": "تقدر تأسس شركة SARL بوحدك ولا مع شركاء، وما كاينش مبلغ أدنى مفروض فالرأسمال. وأهم ميزة هي أنه إلا وقعات شي خسارة، المسؤولية ديالك محدودة غير فالحصة اللي حطيتي فالشركة، وضروري تقيدها فالسجل التجاري (RC).",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 4478 - قانون الشركات 5.96",
+      "publication_date": "1997-05-01"
+    },
+    {
+      "id": "art_comm_cheque",
+      "law_id": "law_commerce",
+      "section_title": "الكتاب الثالث: الأوراق التجارية والشيك",
+      "article_number": "المادة 239 و 316 من مدونة التجارة",
+      "title": "الشيك بدون رصيد والمسطرة القانونية عند الرفض",
+      "original_text": "الشيك أداة وفاء مستحق الأداء بمجرد الاطلاع، ويُعاقب كل من أصدر شيكاً دون توفر رصيد كافٍ وقائم وقت تقديمه للوفاء، أو سحب الرصيد بعد إصداره. وللحامل الحق في استخراج شهادة عدم الأداء من البنك وتوجيه احتجاج والمطالبة بقيمة الشيك والتعويض.",
+      "simple_explanation": "الشيك القانوني هو وسيلة أداء فورية وليس أداة ضمان مؤجلة؛ إصدار شيك بدون رصيد يُعد جنحة يعاقب عليها القانون. عند رجوع الشيك بدون رصيد، تطلب من البنك شهادة عدم الأداء للمتابعة أو استخلاص المبلغ.",
+      "darija_explanation": "الشيك فالقانون المغربي كيتخلص ديك الساعة ماشي للضمانة؛ واللي عطى شيك خاوي (بلا رصيد) كيدخل راسو فجنحة. إلا رجع ليك شيك بلا رصيد، خود من البنكة شهادة عدم الأداء باش تقدر تتابعو وتسترجع فلوسك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 4418 - مدونة التجارة",
+      "publication_date": "1996-10-03"
+    },
+    {
+      "id": "art_comm_payment",
+      "law_id": "law_commerce",
+      "section_title": "الكتاب الثاني: الأصل التجاري وآجال الأداء",
+      "article_number": "المادة 78.2 من مدونة التجارة (القانون 69.21)",
+      "title": "آجال الأداء بين التجار وغرامات التأخير",
+      "original_text": "يحدد أجل أداء المبالغ المستحقة على المعاملات التجارية في ستين يوماً ابتداء من تاريخ تسليم السلع أو تقديم الخدمات ما لم يتفق الطرفان على أجل آخر لا يتجاوز مائة وعشرين يوماً. ويترتب عن التأخير في الأداء استحقاق تعويض وغرامات تأخير قانونية.",
+      "simple_explanation": "يلزم القانون التجاري المقاولات والتجار بأداء الفواتير داخل أجل 60 يوماً (أو 120 يوماً كحد أقصى باتفاق مكتوب)، وفي حال التأخير يحق للدائن المطالبة بتعويض وغرامات تأخير.",
+      "darija_explanation": "فالمعاملات التجارية بين الشركات والتجار، الفاتورة خاصها تخلص فظرف 60 يوم على الأكثر (وحتى 120 يوم إلا تفاهمو عليها كتابة). وإلا تعطل الخلاص، كيوليو عندك فوائد وغرامات ديال التأخير.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "official_reference": "الجريدة الرسمية - القانون رقم 69.21 المتعلق بآجال الأداء",
+      "publication_date": "2023-06-15"
+    },
+    {
+      "id": "art_comm_fonds",
+      "law_id": "law_commerce",
+      "section_title": "الكتاب الثاني: الأصل التجاري وآجال الأداء",
+      "article_number": "المادة 79 و 81 من مدونة التجارة",
+      "title": "الأصل التجاري وحماية الاسم والزبناء",
+      "original_text": "الأصل التجاري مال منقول معنوي يشمل جميع الأموال المنقولة المخصصة لممارسة نشاط تجاري، ويضم وجوباً الزبناء والسمعة التجارية، كما يشمل الاسم التجاري والشعار والحق في الكراء والبضائع والمعدات، ويخضع بيعه أو رهنه لإجراءات الإشهار بالسجل التجاري.",
+      "simple_explanation": "الأصل التجاري (Fonds de commerce) يجمع السمعة والزبناء والحق في الكراء والاسم التجاري، ويحمي التاجر من استغلال اسمه أو فقدان موقعه التجاري دون تعويض وفق شروط القانون.",
+      "darija_explanation": "الأصل التجاري (الفوند دو كوميرس) هو القيمة ديال المحل بالزبناء ديالو والسمعة والاسم والحق فالكراء. ملي كتبغي تبيعو ولا تكريه بالتسيير الحر خاص العقود يتقيدو فالسجل التجاري باش تحفظ حقوقك.",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "official_reference": "الجريدة الرسمية عدد 4418 - مدونة التجارة",
+      "publication_date": "1996-10-03"
+    }
+  ],
+  "lawVersions": [
+    {
+      "id": "ver_tax_ir_2024",
+      "law_id": "law_tax_cgi",
+      "article_id": "art_tax_ir",
+      "article_number": "المادة 73",
+      "version_label": "النسخة السابقة (قانون المالية 2024 وما قبله)",
+      "change_summary": "رفع سقف الدخل السنوي المعفى من الضريبة على الدخل (IR) من 30.000 درهم إلى 40.000 درهم وتخفيض الشريحة العليا من 38% إلى 37%.",
+      "previous_text": "كان السقف المعفى من الضريبة على الدخل محدداً في 30.000 درهم سنوياً، وكانت الشريحة العليا من الدخل تخضع لنسبة 38%.",
+      "new_text": "يُعفى من الضريبة على الدخل الجزء السنوي من الدخل الصافي الذي لا يتجاوز 40.000 درهم سنوياً، وتنخفض الشريحة العليا إلى 37% ابتداءً من فاتح يناير 2025.",
+      "official_reference": "الجريدة الرسمية عدد 7362 مكرر بتاريخ 2024/12/23",
+      "archived_at": "2025-01-01",
+      "source_url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Code-general-des-impots"
+    },
+    {
+      "id": "ver_traffic_points_2023",
+      "law_id": "law_traffic_code",
+      "article_id": "art_traffic_99",
+      "article_number": "المادة 99 و 100",
+      "version_label": "الصيغة قبل التحيين الإجرائي لسنة 2025",
+      "change_summary": "تبسيط مساطر استرجاع النقط وتكريس المعاينة الرقمية وتوضيح حق الطعن وعدم الأداء الفوري عند المنازعة.",
+      "previous_text": "كانت مسطرة استرجاع النقط تتطلب إجراءات ورقية مطولة لدى مراكز تسجيل السيارات دون إشعار رقمي فوري بالرصيد.",
+      "new_text": "يتم خصم النقط واسترجاعها مع تيسير تتبع الرصيد رقمياً وتمكين السائق من استرجاع 4 نقط عبر دورة تكوينية معتمدة في السلامة الطرقية.",
+      "official_reference": "الجريدة الرسمية - تحيينات مدونة السير 52.05",
+      "archived_at": "2025-01-12",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf"
+    },
+    {
+      "id": "ver_penal_alt_2024",
+      "law_id": "law_penal",
+      "article_id": "art_penal_432",
+      "article_number": "تعديلات العقوبات البديلة",
+      "version_label": "ما قبل إدماج العقوبات البديلة بالقانون 43.22",
+      "change_summary": "إدخال نظام العقوبات البديلة في مجموعة القانون الجنائي والمسطرة الجنائية بالنسبة للجنح دون 5 سنوات.",
+      "previous_text": "كانت العقوبات السالبة للحرية قصيرة المدة تُنفذ حصراً داخل المؤسسات السجنية مع إمكانية وقف التنفيذ فقط.",
+      "new_text": "أصبح بإمكان المحكمة الحكم بعقوبات بديلة (المنفعة العامة، السوار الإلكتروني، الغرامة اليومية) وفق شروط القانون 43.22.",
+      "official_reference": "الجريدة الرسمية عدد 7328 بتاريخ 22 غشت 2024",
+      "archived_at": "2025-01-20",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf"
+    },
+    {
+      "id": "ver_commerce_payment_2023",
+      "law_id": "law_commerce",
+      "article_id": "art_comm_payment",
+      "article_number": "المادة 78.2",
+      "version_label": "الصيغة السابقة قبل القانون 69.21",
+      "change_summary": "إقرار غرامات مالية تصاعدية وإلزامية التصريح الإلكتروني بآجال الأداء غير المحترمة بين المقاولات.",
+      "previous_text": "كانت مقتضيات آجال الأداء لا تتضمن آلية ردع تلقائية وتصريحاً دورياً لدى إدارة الضرائب عن الفواتير المتأخرة.",
+      "new_text": "يُفرض أجل 60 يوماً (أو 120 يوماً باتفاق مكتوب) مع غرامات تأخير إلزامية وإقرار دوري بالفواتير غير المؤداة في الأجل.",
+      "official_reference": "الجريدة الرسمية - القانون رقم 69.21",
+      "archived_at": "2024-07-10",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf"
+    },
+    {
+      "id": "ver_lease_repealed_679",
+      "law_id": "law_legacy_rental_1980",
+      "article_id": "art_legacy_679",
+      "article_number": "النص الكامل",
+      "version_label": "نسخة منسوخة (القانون 6.79)",
+      "change_summary": "إلغاء القانون 6.79 بالكامل وتعويضه بالقانون 67.12 المنظم للكراء السكني والمهني.",
+      "previous_text": "كان الظهير 1.80.315 (القانون 6.79) ينظم الكراء السكني بصيغة قديمة قبل سنة 2013.",
+      "new_text": "نُسخ القانون 6.79 بالكامل بمقتضى المادة 73 من القانون 67.12 الذي يشترط الكتابة ويحدد سقف الضمانة في شهرين.",
+      "official_reference": "الجريدة الرسمية عدد 6208 بتاريخ 28 نونبر 2013",
+      "archived_at": "2014-02-28",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_67-12_Ar.pdf"
+    },
+    {
+      "id": "ver_civil_proc_2024",
+      "law_id": "law_civil_proc",
+      "article_id": "art_proc_eviction",
+      "article_number": "مساطر التبليغ والاستعجال",
+      "version_label": "الصيغة السابقة قبل التحديث الرقمي للتبليغ",
+      "change_summary": "اعتماد التبليغ الإلكتروني وتوضيح اختصاصات قضاء القرب والمستعجلات لتسريع الفصل في قضايا الكراء والجوار.",
+      "previous_text": "كان التبليغ القضائي يقتصر على المفوضين القضائيين والبريد المضمون مع آجال ورقية مطولة في النزاعات الاستعجالية.",
+      "new_text": "يُعتمد التبليغ الإلكتروني عبر المنصات الرسمية إلى جانب المفوضين القضائيين مع تقليص آجال البت في الطلبات الاستعجالية.",
+      "official_reference": "الجريدة الرسمية - تحيين قانون المسطرة المدنية",
+      "archived_at": "2024-09-02",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx"
+    },
+    {
+      "id": "ver_alt_penalties_43_22",
+      "law_id": "law_alt_penalties",
+      "article_id": "art_alt_work",
+      "article_number": "المادة 35-1 وما يليها",
+      "version_label": "النظام السابق قبل دخول القانون 43.22 حيز النشر",
+      "change_summary": "إحداث العقوبات البديلة للجنح المحكوم فيها بعقوبة لا تتجاوز خمس سنوات حبساً نافذاً.",
+      "previous_text": "لم يكن القانون الجنائي ينص على استبدال عقوبة الحبس النافذ في الجنح البسيطة بالعمل للمنفعة العامة أو المراقبة الإلكترونية.",
+      "new_text": "تُطبق عقوبات العمل لأجل المنفعة العامة والمراقبة بالسوار الإلكتروني والغرامة اليومية بدل السجن في الجنح دون خمس سنوات.",
+      "official_reference": "الجريدة الرسمية عدد 7328 - القانون رقم 43.22",
+      "archived_at": "2025-01-10",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf"
+    },
+    {
+      "id": "ver_consumer_editorial_2025",
+      "law_id": "law_consumer_31_08",
+      "article_id": "art_cons_36",
+      "article_number": "المادة 36",
+      "version_label": "صياغة إحالة شكلية سابقة",
+      "change_summary": "توحيد الإحالة الشكلية إلى بوابة التبليغ الرقمية لجمعيات حماية المستهلك دون تغيير في الحقوق أو الآجال.",
+      "previous_text": "توجه الشكايات المكتوبة المتعلقة بالبيع عن بُعد إلى المصالح المختصة لدى الوزارة الوصية.",
+      "new_text": "توجه الشكايات المكتوبة المتعلقة بالبيع عن بُعد إلى المصالح المختصة أو عبر البوابة الرقمية المعتمدة لدى الوزارة الوصية.",
+      "official_reference": "ملحق تحيين المراجع — القانون 31.08",
+      "archived_at": "2025-01-25",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf"
+    }
+  ],
+  "legalUpdates": [
+    {
+      "id": "upd_5",
+      "law_id": "law_tax_cgi",
+      "title": "رفع سقف الإعفاء من الضريبة على الدخل إلى 40.000 درهم سنوياً",
+      "change_summary": "دخول تعديلات المادة 73 من المدونة العامة للضرائب حيز التنفيذ ابتداءً من 2025 مع مراجعة شرائح الضريبة على الأجور.",
+      "published_at": "2025-01-01",
+      "source_url": "https://www.tax.gov.ma/wps/portal/DGI/Documentation-fiscale/Code-general-des-impots",
+      "importance": "major"
+    },
+    {
+      "id": "upd_6",
+      "law_id": "law_alt_penalties",
+      "title": "نشر القانون رقم 43.22 المتعلق بالعقوبات البديلة في الجريدة الرسمية",
+      "change_summary": "اعتماد العمل لأجل المنفعة العامة والسوار الإلكتروني والغرامة اليومية كبدائل قانونية للعقوبات السالبة للحرية قصيرة المدة.",
+      "published_at": "2025-01-10",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/BO/2024/BO_7328_Ar.pdf",
+      "importance": "major"
+    },
+    {
+      "id": "upd_7",
+      "law_id": "law_consumer_31_08",
+      "title": "تحديث مرجع البوابة الرقمية لتلقي شكايات المستهلكين",
+      "change_summary": "تحديث شكلي لإضافة رابط البوابة الرقمية المعتمدة لتلقي شكايات البيع عن بُعد دون تعديل في مدة التراجع أو الغرامات.",
+      "published_at": "2025-01-25",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Loi_31-08_Ar.pdf",
+      "importance": "minor"
+    },
+    {
+      "id": "upd_1",
+      "law_id": "law_penal",
+      "title": "تعديلات تشديد العقوبات في حالات الفرار بعد حوادث السير",
+      "change_summary": "مراجعة مقتضيات الزجر المتعلقة بعدم التوقف بعد وقوع حادثة سير وتوثيق المعاينات الرقمية لتسهيل حماية حقوق المتضررين.",
+      "published_at": "2025-01-20",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/Penal.aspx",
+      "importance": "major"
+    },
+    {
+      "id": "upd_2",
+      "law_id": "law_traffic_code",
+      "title": "تحيين ضوابط المعاينة الإلكترونية واسترجاع نقط رخصة السياقة",
+      "change_summary": "تبسيط مساطر استرجاع النقط عبر الدورات التكوينية وتوضيح حقوق السائق عند الاعتراض على المخالفات.",
+      "published_at": "2025-01-12",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_route_Ar.pdf",
+      "importance": "major"
+    },
+    {
+      "id": "upd_3",
+      "law_id": "law_civil_proc",
+      "title": "تسريع المساطر الاستعجالية والرقمنة في قضايا الكراء والجوار",
+      "change_summary": "تعزيز مساطر التبليغ الإلكتروني وتوضيح اختصاصات قضاء القرب والمستعجلات في النزاعات المدنية اليومية.",
+      "published_at": "2024-09-02",
+      "source_url": "https://adala.justice.gov.ma/AR/Legislation/TextesJuridiques/ProcedureCivile.aspx",
+      "importance": "major"
+    },
+    {
+      "id": "upd_4",
+      "law_id": "law_commerce",
+      "title": "دخول مقتضيات آجال الأداء وغرامات التأخير حيز التنفيذ الكامل",
+      "change_summary": "تحديد سقف 60 إلى 120 يوماً لأداء الفواتير التجارية بين المقاولات وحماية التجار من التأخير غير المبرر.",
+      "published_at": "2024-07-10",
+      "source_url": "https://www.sgg.gov.ma/Portals/0/lois/Code_commerce_Ar.pdf",
+      "importance": "major"
+    }
+  ],
+  "glossaryCategories": [
+    {
+      "id": "all",
+      "label": "الكل"
+    },
+    {
+      "id": "labor",
+      "label": "الشغل"
+    },
+    {
+      "id": "family",
+      "label": "الأسرة"
+    },
+    {
+      "id": "realestate",
+      "label": "العقار والكراء"
+    },
+    {
+      "id": "procedure",
+      "label": "المساطر والقضاء"
+    },
+    {
+      "id": "commerce",
+      "label": "التجارة والمستهلك"
+    },
+    {
+      "id": "traffic_penal",
+      "label": "المرور والجنائي"
+    },
+    {
+      "id": "documents",
+      "label": "الوثائق والمدنية"
+    }
+  ],
+  "glossaryTerms": [
+    {
+      "id": "term_abusive_dismissal",
+      "term": "الفصل التعسفي",
+      "aliases": [
+        "فصلاً تعسفياً",
+        "فصل الأجير",
+        "الطرد التعسفي"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Licenciement abusif",
+      "simple_explanation": "طرد الأجير من العمل دون سبب جدي ومشروع أو دون احترام مسطرة الاستماع القانونية داخل أجل 8 أيام.",
+      "darija_explanation": "ملي الباترون يجري عليك من الخدمة بدون سبب معقول ومثبت، ولا بلا ما يدير معاك جلسة الاستماع اللي كيفرضها القانون. فهاد الحالة كيتسمى طرد ظالم وكيعطيك الحق فالتعويض.",
+      "example_darija": "مثلاً: يوصلك ميساج فالواتساب كيقول لك ما بقيتيش خدام معنا ابتداءً من غدا بلا استدعاء ولا محضر.",
+      "relatedArticleIds": [
+        "art_labor_35",
+        "art_labor_41"
+      ],
+      "definition": "طرد الأجير من العمل دون سبب جدي ومشروع أو دون احترام مسطرة الاستماع القانونية داخل أجل 8 أيام."
+    },
+    {
+      "id": "term_hearing_procedure",
+      "term": "مسطرة الاستماع",
+      "aliases": [
+        "الاستماع إليه",
+        "جلسة الاستماع"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Procédure d’écoute disciplinaire",
+      "simple_explanation": "جلسة إلزامية يستدعي فيها المشغل الأجير لتقديم دفاعه بحضور مندوب الأجراء قبل اتخاذ قرار الفصل داخل أجل 8 أيام.",
+      "darija_explanation": "هي جلسة رسمية ضروري يديرها معاك المشغل قبل ما يطردك، باش تسمع التهمة وتدافع على راسك قدام مندوب الأجراء أو ممثل نقابي، ويكتبو محضر كتسني عليه.",
+      "example_darija": "إلا ما عيط لكش الباترون فـ 8 أيام من نهار عرف الخطأ وما دارش المحضر، الطرد كيولي باطل قانونياً.",
+      "relatedArticleIds": [
+        "art_labor_35"
+      ],
+      "definition": "جلسة إلزامية يستدعي فيها المشغل الأجير لتقديم دفاعه بحضور مندوب الأجراء قبل اتخاذ قرار الفصل داخل أجل 8 أيام."
+    },
+    {
+      "id": "term_notice_period",
+      "term": "أجل الإخطار",
+      "aliases": [
+        "مهلة الإخطار",
+        "الإخبار المسبق"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Délai de préavis",
+      "simple_explanation": "المهلة الزمنية التي يجب على الطرف الراغب في إنهاء عقد العمل إعلام الطرف الآخر بها مسبقاً أو أداء تعويض يوازيها.",
+      "darija_explanation": "هي المدة اللي خاصك تعلم فيها الشركة قبل ما تخرج بالاستقالة، ولا خاص الشركة تعلمك بها قبل ما تسالي العقد، باش كل واحد يدبر راسو. إلا خرجوك دغيا بلا إخبار، كيخلصوك فديك المدة.",
+      "example_darija": "بالنسبة للمستخدمين والأطر كتراوح مدة الإخطار غالباً بين شهر و3 شهور على حساب الأقدمية.",
+      "relatedArticleIds": [
+        "art_labor_41"
+      ],
+      "definition": "المهلة الزمنية التي يجب على الطرف الراغب في إنهاء عقد العمل إعلام الطرف الآخر بها مسبقاً أو أداء تعويض يوازيها."
+    },
+    {
+      "id": "term_labor_inspector",
+      "term": "مفتش الشغل",
+      "aliases": [
+        "مفتشية الشغل",
+        "الصلح التمهيدي"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Inspecteur du travail",
+      "simple_explanation": "موظف عمومي تابع لوزارة الشغل يراقب تطبيق مدونة الشغل ويحاول إجراء الصلح التمهيدي بين الأجير والمشغل قبل اللجوء إلى المحكمة.",
+      "darija_explanation": "هو المسؤول اللي كيمثل الدولة فمشاكل الخدمة. إلا وقع لك مشكل فالشركة (تأخر الخلصة، الطرد، ما عطاوكش شهادة العمل)، كتمشي لعندو يدير محاولة صلح ويوثق ليك المحضر.",
+      "example_darija": "مفتش الشغل فابور وما كتخلص عليه والو، وكيعيط للباترون باش تحلو المشكل ودياً قبل المحكمة.",
+      "relatedArticleIds": [
+        "art_labor_41",
+        "art_labor_362"
+      ],
+      "definition": "موظف عمومي تابع لوزارة الشغل يراقب تطبيق مدونة الشغل ويحاول إجراء الصلح التمهيدي بين الأجير والمشغل قبل اللجوء إلى المحكمة."
+    },
+    {
+      "id": "term_employee_rep",
+      "term": "مندوب الأجراء",
+      "aliases": [
+        "الممثل النقابي"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Délégué des salariés",
+      "simple_explanation": "أجير ينتخبه العمال داخل المقاولة لتمثيلهم والدفاع عن حقوقهم وحضور جلسات الاستماع التأديبية.",
+      "darija_explanation": "هو خدام بحالك منتخب من طرف الموظفين باش يوصل صوتهم للإدارة ويحضر معاك كشاهد ومحامي معنوي إلا استدعاوك لجلسة استماع.",
+      "relatedArticleIds": [
+        "art_labor_35"
+      ],
+      "definition": "أجير ينتخبه العمال داخل المقاولة لتمثيلهم والدفاع عن حقوقهم وحضور جلسات الاستماع التأديبية."
+    },
+    {
+      "id": "term_work_certificate",
+      "term": "شهادة الشغل",
+      "aliases": [
+        "شهادة العمل"
+      ],
+      "categoryId": "labor",
+      "categoryLabel": "الشغل",
+      "french_term": "Certificat de travail",
+      "simple_explanation": "وثيقة إلزامية يسلمها المشغل للأجير عند انتهاء العقد داخل 8 أيام تثبت مدة العمل والمهام دون أي تعليق سلبي.",
+      "darija_explanation": "ورقة رسمية خاص الباترون يعطيها لك فـ 8 أيام ملي تسالي الخدمة، فيها غير فوقاش دخلتي وفوقاش خرجتي وشنو كنتي كتخدم بلا ما يكتب فيها سبب الخروج.",
+      "relatedArticleIds": [
+        "art_labor_72"
+      ],
+      "definition": "وثيقة إلزامية يسلمها المشغل للأجير عند انتهاء العقد داخل 8 أيام تثبت مدة العمل والمهام دون أي تعليق سلبي."
+    },
+    {
+      "id": "term_chiqaq",
+      "term": "التطليق للشقاق",
+      "aliases": [
+        "الشقاق",
+        "إصلاح ذات البين"
+      ],
+      "categoryId": "family",
+      "categoryLabel": "الأسرة",
+      "french_term": "Divorce pour discorde (Chiqaq)",
+      "simple_explanation": "مسطرة قضائية تمكن الزوج أو الزوجة من طلب إنهاء العلاقة الزوجية عند استحالة استمرار العشرة بعد محاولة الصلح داخل أجل أقصاه 6 أشهر.",
+      "darija_explanation": "مسطرة فالمدونة كتعطي الحق للزوجة ولا الزوج يطلبو الطلاق ملي كتولي الحياة الزوجية صعيبة وما بقاش التفاهم. القاضي كيحاول الصلح فالأول، وإلا ما تصالحوش كيحكم بالطلاق فظرف ما كيفوتش 6 شهور.",
+      "example_darija": "إلا طلبات الزوجة التطليق للشقاق وما تصالحوش، كتبقى عندها حقوقها بحال النفقة والمتعة ومؤخر الصداق على حساب المسؤولية.",
+      "relatedArticleIds": [
+        "art_family_94",
+        "art_family_84"
+      ],
+      "definition": "مسطرة قضائية تمكن الزوج أو الزوجة من طلب إنهاء العلاقة الزوجية عند استحالة استمرار العشرة بعد محاولة الصلح داخل أجل أقصاه 6 أشهر."
+    },
+    {
+      "id": "term_deferred_dowry",
+      "term": "الصداق المؤخر",
+      "aliases": [
+        "كالئ الصداق",
+        "الصداق"
+      ],
+      "categoryId": "family",
+      "categoryLabel": "الأسرة",
+      "french_term": "Reliquat de dot (Sadaq différé)",
+      "simple_explanation": "الجزء المتفق على تأجيل دفعه من الصداق (المهر) والمستحق للزوجة عند الطلاق أو الوفاة.",
+      "darija_explanation": "هو المبلغ اللي بقا من الصداق وما تخلصش نهار العقد وتأجل لوقت لاحق؛ وملي كيوقع الطلاق خاص الزوج يخلصو لمراتو كامل.",
+      "relatedArticleIds": [
+        "art_family_84"
+      ],
+      "definition": "الجزء المتفق على تأجيل دفعه من الصداق (المهر) والمستحق للزوجة عند الطلاق أو الوفاة."
+    },
+    {
+      "id": "term_moutaa",
+      "term": "المتعة",
+      "aliases": [
+        "تعويض المتعة"
+      ],
+      "categoryId": "family",
+      "categoryLabel": "الأسرة",
+      "french_term": "Indemnité de consolation (Moutâa)",
+      "simple_explanation": "تعويض مالي تمنحه المحكمة للزوجة المطلقة يراعى فيه مدة الزواج والوضعية المالية للزوج وأسباب الطلاق ومدى تعسفه.",
+      "darija_explanation": "فلوس ديال التعويض كيحكم بها القاضي للمرا ملي كتطلق، وكيقدرها على حساب شحال داز ديال السنين فالزواج، واش الراجل ميسور، وشكون اللي تسبب فالطلاق.",
+      "relatedArticleIds": [
+        "art_family_84"
+      ],
+      "definition": "تعويض مالي تمنحه المحكمة للزوجة المطلقة يراعى فيه مدة الزواج والوضعية المالية للزوج وأسباب الطلاق ومدى تعسفه."
+    },
+    {
+      "id": "term_hadana",
+      "term": "الحضانة",
+      "aliases": [
+        "المحضون",
+        "رعاية المحضون"
+      ],
+      "categoryId": "family",
+      "categoryLabel": "الأسرة",
+      "french_term": "Garde des enfants (Hadana)",
+      "simple_explanation": "رعاية الطفل والقيام بشؤونه وتربيته بعد انفصال الأبوين إلى سن 18 سنة، وتُمنح أولاً للأم ثم للأب ثم لأم الأم.",
+      "darija_explanation": "شكون اللي غادي يربي الوليدات ويسكنو معاه بعد الطلاق. القانون كيعطيها للأم هي اللولة، ومن بعد للأب، ومن بعد للجدة من جهة الأم، وحتى يوصلو الدراري لـ 18 عام، واللي ما حاضنش كيبقى عندو حق الزيارة.",
+      "relatedArticleIds": [
+        "art_family_166"
+      ],
+      "definition": "رعاية الطفل والقيام بشؤونه وتربيته بعد انفصال الأبوين إلى سن 18 سنة، وتُمنح أولاً للأم ثم للأب ثم لأم الأم."
+    },
+    {
+      "id": "term_nafaqa",
+      "term": "النفقة",
+      "aliases": [
+        "نفقة العدة",
+        "الملزم بالنفقة"
+      ],
+      "categoryId": "family",
+      "categoryLabel": "الأسرة",
+      "french_term": "Pension alimentaire (Nafaqa)",
+      "simple_explanation": "واجب مالي يشمل التغذية والكسوة والعلاج والسكن والتعليم للأبناء والزوجة، وتبت المحكمة في طلبها خلال شهر واحد كأقصى أجل.",
+      "darija_explanation": "هي المصروف الشهري اللي خاص الأب يخلصو على ولادو (الماكلة، الحوايج، الدوا، القراية والسكن)، وحتى للزوجة ففترة العدة. والمحكمة خاصها تحكم فيها دغيا فـ أقل من شهر.",
+      "relatedArticleIds": [
+        "art_family_189",
+        "art_family_84"
+      ],
+      "definition": "واجب مالي يشمل التغذية والكسوة والعلاج والسكن والتعليم للأبناء والزوجة، وتبت المحكمة في طلبها خلال شهر واحد كأقصى أجل."
+    },
+    {
+      "id": "term_rent_amount",
+      "term": "الوجيبة الكرائية",
+      "aliases": [
+        "السومة الكرائية",
+        "واجبات الكراء"
+      ],
+      "categoryId": "realestate",
+      "categoryLabel": "العقار والكراء",
+      "french_term": "Loyer mensuel",
+      "simple_explanation": "المبلغ الشهري المتفق عليه في عقد الكراء مقابل الانتفاع بالمحل السكني أو المهني، ولا تجوز مراجعته إلا كل 3 سنوات.",
+      "darija_explanation": "هو ثمن الكراء اللي كتخلصو كل شهر لمول الدار ولا مول المحل. وما يقدرش يزيد فيه كل عام، غير مرة وحدة كل 3 سنين وبحد أقصى 8% للسكن و10% للمهني.",
+      "relatedArticleIds": [
+        "art_lease_3",
+        "art_lease_31"
+      ],
+      "definition": "المبلغ الشهري المتفق عليه في عقد الكراء مقابل الانتفاع بالمحل السكني أو المهني، ولا تجوز مراجعته إلا كل 3 سنوات."
+    },
+    {
+      "id": "term_deposit",
+      "term": "الضمانة",
+      "aliases": [
+        "مبلغ الضمانة",
+        "التسبيق"
+      ],
+      "categoryId": "realestate",
+      "categoryLabel": "العقار والكراء",
+      "french_term": "Dépôt de garantie / Caution",
+      "simple_explanation": "مبلغ احتياطي يودعه المكتري عند التعاقد بحد أقصى لا يتعدى وجيبة شهرين في القانون 67.12، ويُرد خلال شهر من الإخلاء.",
+      "darija_explanation": "التسبيق اللي كتحطو عند مول الدار نهار كتكري. القانون كيمنع يطلب كثر من كراء شهرين، وملي كتخوي الدار وترد السوارت بلا ما تخسر والو خاصو يرد لك فلوسك فظرف شهر.",
+      "relatedArticleIds": [
+        "art_lease_3"
+      ],
+      "definition": "مبلغ احتياطي يودعه المكتري عند التعاقد بحد أقصى لا يتعدى وجيبة شهرين في القانون 67.12، ويُرد خلال شهر من الإخلاء."
+    },
+    {
+      "id": "term_eviction",
+      "term": "الإفراغ",
+      "aliases": [
+        "إشعاراً بالإفراغ",
+        "الإنذار بالإفراغ",
+        "إخلاء المحل"
+      ],
+      "categoryId": "realestate",
+      "categoryLabel": "العقار والكراء",
+      "french_term": "Expulsion / Congé locatif",
+      "simple_explanation": "إنهاء عقد الكراء وإخلاء المحل، ولا يصح إلا بتوجيه إشعار قانوني معلل عبر مفوض قضائي ومنح مهلة لا تقل عن شهرين وتصحيحه بحكم قضائي.",
+      "darija_explanation": "هو الخروج من الدار ولا المحل المكرا. مول الدار ما عندوش الحق يخرجك غي بالهضرة ولا يبدل القفل؛ ضروري يصيفط إنذار على يد مفوض قضائي فيه السبب القانوني ويعطيك على الأقل شهرين، والمحكمة هي اللي كتحكم.",
+      "relatedArticleIds": [
+        "art_lease_45",
+        "art_civil_20"
+      ],
+      "definition": "إنهاء عقد الكراء وإخلاء المحل، ولا يصح إلا بتوجيه إشعار قانوني معلل عبر مفوض قضائي ومنح مهلة لا تقل عن شهرين وتصحيحه بحكم قضائي."
+    },
+    {
+      "id": "term_possession",
+      "term": "حيازة العقار",
+      "aliases": [
+        "الترامي",
+        "انتزاع عقار"
+      ],
+      "categoryId": "realestate",
+      "categoryLabel": "العقار والكراء",
+      "french_term": "Possession immobilière",
+      "simple_explanation": "السيطرة المادية والقانونية الفعلية على العقار أو السكن، ويحميها القانون الجنائي من أي اقتحام أو تغيير للأقفال بالقوة دون حكم قضائي.",
+      "darija_explanation": "ملي كتكون ساكن ولا شاد محل بطريقة قانونية، كتسمى عندك الحيازة. حتى واحد ما عندو الحق يدخل بالسيف ولا يبدل ليك القفل ولا يلوح حوايجك بلا حكم ديال المحكمة، وإلا كتعتبر جريمة الترامي.",
+      "relatedArticleIds": [
+        "art_penal_570"
+      ],
+      "definition": "السيطرة المادية والقانونية الفعلية على العقار أو السكن، ويحميها القانون الجنائي من أي اقتحام أو تغيير للأقفال بالقوة دون حكم قضائي."
+    },
+    {
+      "id": "term_summary_judgment",
+      "term": "قضاء المستعجلات",
+      "aliases": [
+        "قاضياً للمستعجلات",
+        "المستعجلات",
+        "المقال الاستعجالي"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Juge des référés",
+      "simple_explanation": "مسطرة سريعة أمام رئيس المحكمة لإصدار أوامر فورية لرفع ضرر حالٍ أو تعدٍ واضح لا يحتمل الانتظار دون المساس بجوهر الحق.",
+      "darija_explanation": "مسطرة مزروبة عند رئيس المحكمة ملي كيكون شي مشكل عاجل ما كيصبرش بحال إلا مول الدار قطع عليك الما والضو، ولا الجار كيقطر لك الما وكيريب ليك الحيط. القاضي كيصدر أمر دغيا باش يوقف الضرر.",
+      "relatedArticleIds": [
+        "art_civil_149"
+      ],
+      "definition": "مسطرة سريعة أمام رئيس المحكمة لإصدار أوامر فورية لرفع ضرر حالٍ أو تعدٍ واضح لا يحتمل الانتظار دون المساس بجوهر الحق."
+    },
+    {
+      "id": "term_bailiff",
+      "term": "مفوض قضائي",
+      "aliases": [
+        "المفوض القضائي"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Huissier de justice",
+      "simple_explanation": "مهني قانوني محلف يختص بتبليغ الإنذارات والاستدعاءات والأحكام القضائية وإجراء المعاينات المادية لإثبات الوقائع.",
+      "darija_explanation": "موظف قانوني محلف كيجي يعاين المشكل بعينيه ويكتب عليه محضر رسمي مقبول فالمحكمة (بحال الضرر ديال الجار ولا رفض استلام الكراء)، وكيوصل الاستدعاءات والإنذارات والأحكام للناس.",
+      "example_darija": "إلا الجار دار ليك تسرب الما وما بغاش يصلحو، عيط لمفوض قضائي يدير ليك محضر معاينة بالصور.",
+      "relatedArticleIds": [
+        "art_lease_45",
+        "art_civil_neighbor"
+      ],
+      "definition": "مهني قانوني محلف يختص بتبليغ الإنذارات والأحكام القضائية وإجراء المعاينات المادية لإثبات الوقائع."
+    },
+    {
+      "id": "term_formal_notice",
+      "term": "الإنذار",
+      "aliases": [
+        "إنذاراً رسمياً",
+        "الإعذار"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Mise en demeure",
+      "simple_explanation": "مراسلة رسمية مكتوبة يوجهها طرف لآخر عبر مفوض قضائي أو البريد المضمون لمطالبته بتنفيذ التزام قانوني داخل أجل محدد قبل رفع الدعوى.",
+      "darija_explanation": "رسالة رسمية مكتوبة كتصيفطها للخصم (غالباً على يد مفوض قضائي ولا بريد مضمون مع الإشعار بالتوصل) كتعلمو فيها بلي خاصو يرد لك حقك فظرف معين قبل ما تمشي للمحكمة.",
+      "relatedArticleIds": [
+        "art_civil_20",
+        "art_lease_45"
+      ],
+      "definition": "مراسلة رسمية مكتوبة يوجهها طرف لآخر عبر مفوض قضائي أو البريد المضمون لمطالبته بتنفيذ التزام قانوني داخل أجل محدد قبل رفع الدعوى."
+    },
+    {
+      "id": "term_opening_petition",
+      "term": "المقال الافتتاحي",
+      "aliases": [
+        "ترفع الدعوى",
+        "بمقال مكتوب",
+        "مقالاً مكتوباً"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Requête introductive d’instance",
+      "simple_explanation": "الطلب المكتوب الأول الذي يقدمه المدعي أو محاميه إلى كتابة ضبط المحكمة لافتتاح الدعوى، ويتضمن هوية الأطراف والوقائع والطلبات.",
+      "darija_explanation": "هي الورقة اللولة المكتوبة اللي كتحطها فالمحكمة باش تفتح ملف ديال الدعوى؛ كتكتب فيها سميتك وسمية الشخص اللي كتشتكي بيه، وشنو واقع بالتفصيل، وشنو باغي القاضي يحكم ليك، ومعاها الوثائق.",
+      "relatedArticleIds": [
+        "art_civil_31"
+      ],
+      "definition": "الطلب المكتوب الأول الذي يقدمه المدعي أو محاميه إلى كتابة ضبط المحكمة لافتتاح الدعوى، ويتضمن هوية الأطراف والوقائع والطلبات."
+    },
+    {
+      "id": "term_court_clerk",
+      "term": "كتابة الضبط",
+      "aliases": [
+        "أعوان كتابة الضبط"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Greffe du tribunal",
+      "simple_explanation": "الجهاز الإداري بالمحكمة المكلف بتسجيل الدعاوى واستخلاص الرسوم القضائية وتحرير محاضر الجلسات وتسليم نسخ الأحكام.",
+      "darija_explanation": "هو البيرو والمصلحة الإدارية وسط المحكمة فين كتحط الملفات والشكايات، وفين كتخلص المصاريف القضائية وتاخد نسخة الحكم ديالك من بعد.",
+      "relatedArticleIds": [
+        "art_civil_31"
+      ],
+      "definition": "الجهاز الإداري بالمحكمة المكلف بتسجيل الدعاوى واستخلاص الرسوم القضائية وتحرير محاضر الجلسات وتسليم نسخ الأحكام."
+    },
+    {
+      "id": "term_prosecutor",
+      "term": "وكيل الملك",
+      "aliases": [
+        "النيابة العامة"
+      ],
+      "categoryId": "procedure",
+      "categoryLabel": "المساطر والقضاء",
+      "french_term": "Procureur du Roi",
+      "simple_explanation": "ممثل النيابة العامة بالمحكمة الابتدائية المكلف بتلقي الشكايات الجنائية ومراقبة أبحاث الشرطة القضائية وتحريك المتابعات وتصحيح الأخطاء المادية.",
+      "darija_explanation": "هو المسؤول الأول على النيابة العامة فالمحكمة الابتدائية. عندو كتحط الشكايات ديال النصب، السرقة، العنف، الشيك بلا رصيد، وحتى طلب تصحيح الأخطاء المادية فعقود الحالة المدنية.",
+      "relatedArticleIds": [
+        "art_penal_540",
+        "art_nat_civil_34"
+      ],
+      "definition": "ممثل النيابة العامة بالمحكمة الابتدائية المكلف بتلقي الشكايات الجنائية ومراقبة أبحاث الشرطة القضائية وتحريك المتابعات وتصحيح الأخطاء المادية."
+    },
+    {
+      "id": "term_hidden_defects",
+      "term": "العيوب الخفية",
+      "aliases": [
+        "الضمان القانوني للعيوب الخفية",
+        "عيب مخفي"
+      ],
+      "categoryId": "commerce",
+      "categoryLabel": "التجارة والمستهلك",
+      "french_term": "Vices cachés",
+      "simple_explanation": "أعطاب أو نقائص غير ظاهرة عند الشراء تجعل المنتوج غير صالح للاستعمال المعد له أو تنقص من قيمته وتخول استبداله أو إصلاحه أو استرداد الثمن.",
+      "darija_explanation": "شي ديفو ولا عطب كان مخبي فالسلعة نهار شريتيها وما شفتيهش، وملي بديتي كتستعملها بان وما خلاتكش تستافد منها. القانون كيعطيك الحق تصلحها فابور، تبدلها ولا ترجع فلوسك.",
+      "relatedArticleIds": [
+        "art_consumer_65"
+      ],
+      "definition": "أعطاب أو نقائص غير ظاهرة عند الشراء تجعل المنتوج غير صالح للاستعمال المعد له أو تنقص من قيمته وتخول استبداله أو إصلاحه أو استرداد الثمن."
+    },
+    {
+      "id": "term_withdrawal_right",
+      "term": "حق التراجع",
+      "aliases": [
+        "حقه في التراجع",
+        "أجل سبعة أيام"
+      ],
+      "categoryId": "commerce",
+      "categoryLabel": "التجارة والمستهلك",
+      "french_term": "Droit de rétractation",
+      "simple_explanation": "حق المستهلك في إلغاء عقد الشراء عن بُعد خلال 7 أيام كاملة من تاريخ التسلم وإرجاع السلعة واسترداد الثمن دون تبرير أو غرامة.",
+      "darija_explanation": "ملي كتشري شي حاجة أونلاين (من الإنترنت ولا بالتيليفون)، القانون كيعطيك مهلة ديال 7 أيام من نهار توصلك تقدر ترجعها وتاخد فلوسك بلا ما تعطي حتى مبرر وبلا غرامة.",
+      "relatedArticleIds": [
+        "art_consumer_36"
+      ],
+      "definition": "حق المستهلك في إلغاء عقد الشراء عن بُعد خلال 7 أيام كاملة من تاريخ التسلم وإرجاع السلعة واسترداد الثمن دون تبرير أو غرامة."
+    },
+    {
+      "id": "term_commercial_register",
+      "term": "السجل التجاري",
+      "aliases": [
+        "بالسجل التجاري",
+        "RC"
+      ],
+      "categoryId": "commerce",
+      "categoryLabel": "التجارة والمستهلك",
+      "french_term": "Registre du commerce (RC)",
+      "simple_explanation": "السجل الرسمي الممسوك بالمحكمة التجارية الذي تُقيد فيه الشركات والتجار لإثبات أهليتهم التجارية وشخصيتهم المعنوية.",
+      "darija_explanation": "هو السجل الرسمي عند المحكمة التجارية اللي كتقيد فيه أي شركة ولا تاجر قانوني، وكياخد به رقم RC اللي كيثبت بلي النشاط التجاري قانوني ومعترف به.",
+      "relatedArticleIds": [
+        "art_comm_sarl",
+        "art_comm_fonds"
+      ],
+      "definition": "السجل الرسمي الممسوك بالمحكمة التجارية الذي تُقيد فيه الشركات والتجار لإثبات أهليتهم التجارية وشخصيتهم المعنوية."
+    },
+    {
+      "id": "term_fonds_commerce",
+      "term": "الأصل التجاري",
+      "aliases": [
+        "الفوند دو كوميرس",
+        "Fonds de commerce"
+      ],
+      "categoryId": "commerce",
+      "categoryLabel": "التجارة والمستهلك",
+      "french_term": "Fonds de commerce",
+      "simple_explanation": "مال منقول معنوي يشمل الزبناء والسمعة التجارية والاسم التجاري والحق في الكراء والبضائع والمعدات المخصصة لنشاط تجاري.",
+      "darija_explanation": "القيمة الكاملة ديال المحل التجاري (ماشي غير الحيوط، ولكن الكليان، السمعة، الاسم التجاري والحق فالكراء). تقدر تبيعو ولا ترهنو ولا تكريه بالتسيير الحر بتسجيل فالسجل التجاري.",
+      "relatedArticleIds": [
+        "art_comm_fonds"
+      ],
+      "definition": "مال منقول معنوي يشمل الزبناء والسمعة التجارية والاسم التجاري والحق في الكراء والبضائع والمعدات المخصصة لنشاط تجاري."
+    },
+    {
+      "id": "term_bounced_check",
+      "term": "الشيك بدون رصيد",
+      "aliases": [
+        "شيكاً دون توفر رصيد",
+        "شهادة عدم الأداء"
+      ],
+      "categoryId": "commerce",
+      "categoryLabel": "التجارة والمستهلك",
+      "french_term": "Chèque sans provision",
+      "simple_explanation": "إصدار شيك مع عدم توفر رصيد كافٍ وقائم بالبنك عند تقديمه، ويعد جنحة يعاقب عليها القانون، وتثبت بشهادة عدم الأداء البنكية.",
+      "darija_explanation": "الشيك فالقانون راه بحال الفلوس كيتخلص ديك الساعة ماشي ورقة للضمانة؛ واللي عطاك شيك وما فيهش الفلوس فالبنكة كتطلب شهادة عدم الأداء وتقدر تتابعو جنائياً باش تاخد رزقك.",
+      "relatedArticleIds": [
+        "art_comm_cheque"
+      ],
+      "definition": "إصدار شيك مع عدم توفر رصيد كافٍ وقائم بالبنك عند تقديمه، ويعد جنحة يعاقب عليها القانون، وتثبت بشهادة عدم الأداء البنكية."
+    },
+    {
+      "id": "term_amicable_constat",
+      "term": "المعاينة الودية",
+      "aliases": [
+        "الكونسطا",
+        "Constat"
+      ],
+      "categoryId": "traffic_penal",
+      "categoryLabel": "المرور والجنائي",
+      "french_term": "Constat amiable d’accident",
+      "simple_explanation": "وثيقة موحدة يحررها السائقان ويوقعانها بالتراضي في حوادث السير المادية البسيطة الخالية من الجرحى لتقديمها لشركة التأمين خلال 5 أيام.",
+      "darija_explanation": "هي الورقة ديال الكونسطا اللي كيعمرها السائقين بجوج ملي كتوقع كسيدة خفيفة ديال الحديد وما فيها حتى مجروح، وكيدفعوها للاسيرونس فظرف 5 أيام باش يتكلف بالتعويض.",
+      "relatedArticleIds": [
+        "art_traffic_137"
+      ],
+      "definition": "وثيقة موحدة يحررها السائقان ويوقعانها بالتراضي في حوادث السير المادية البسيطة الخالية من الجرحى لتقديمها لشركة التأمين خلال 5 أيام."
+    },
+    {
+      "id": "term_settlement_fine",
+      "term": "الغرامة التصالحية",
+      "aliases": [
+        "الخطية",
+        "مخالفة السير",
+        "البروصي"
+      ],
+      "categoryId": "traffic_penal",
+      "categoryLabel": "المرور والجنائي",
+      "french_term": "Amende transactionnelle et forfaitaire",
+      "simple_explanation": "غرامة مخففة يتيحها قانون السير للمخالف إذا أداها فوراً أو خلال 15 يوماً دون متابعة قضائية، مع حقه في الاعتراض وإحالة المحضر للمحكمة.",
+      "darija_explanation": "هي الخطية اللي كتخلصها ملي كدير مخالفة ديال السير (البروصي). إلا خلصتيها فالبلاصة ولا فـ 15 يوم اللولة كينقص ثمنها، وإلا كنتي ما مقتنعش بالمخالفة تقدر ترفض الخلاص وتطلب تمشي للمحكمة.",
+      "relatedArticleIds": [
+        "art_traffic_184"
+      ],
+      "definition": "غرامة مخففة يتيحها قانون السير للمخالف إذا أداها فوراً أو خلال 15 يوماً دون متابعة قضائية، مع حقه في الاعتراض وإحالة المحضر للمحكمة."
+    },
+    {
+      "id": "term_impound",
+      "term": "المحجز",
+      "aliases": [
+        "إيداعها بالمحجز",
+        "الفوريان"
+      ],
+      "categoryId": "traffic_penal",
+      "categoryLabel": "المرور والجنائي",
+      "french_term": "Fourrière municipale",
+      "simple_explanation": "مكان مخصص لإيداع المركبات المحجوزة قانونياً من طرف الشرطة أو الدرك بسبب مخالفات خطيرة كالسير دون تأمين ساري المفعول.",
+      "darija_explanation": "هو الفوريان فين كيحطو الطوموبيل ولا الموطور ملي كيديرو ليه حجز قانوني، بحال ملي كيسوق شي واحد بلا تأمين (لاسيرونس) ولا برخصة مسحوبة.",
+      "relatedArticleIds": [
+        "art_traffic_102"
+      ],
+      "definition": "مكان مخصص لإيداع المركبات المحجوزة قانونياً من طرف الشرطة أو الدرك بسبب مخالفات خطيرة كالسير دون تأمين ساري المفعول."
+    },
+    {
+      "id": "term_fraud",
+      "term": "النصب",
+      "aliases": [
+        "الاحتيال",
+        "جريمة النصب"
+      ],
+      "categoryId": "traffic_penal",
+      "categoryLabel": "المرور والجنائي",
+      "french_term": "Escroquerie",
+      "simple_explanation": "استعمال أساليب احتيالية أو تأكيدات كاذبة أو إخفاء حقائق لإيقاع الضحية في الغلط والاستيلاء على ماله، ويعاقب عليها بالحبس والغرامة.",
+      "darija_explanation": "ملي شي حد يستعمل الكذوب، التزوير ولا الحيلة باش يديلك فلوسك ولا ممتلكاتك. هادي جنحة خطيرة كتحط فيها شكاية بالأدلة عند وكيل الملك ولا الشرطة القضائية.",
+      "relatedArticleIds": [
+        "art_penal_540"
+      ],
+      "definition": "استعمال أساليب احتيالية أو تأكيدات كاذبة أو إخفاء حقائق لإيقاع الضحية في الغلط والاستيلاء على ماله، ويعاقب عليها بالحبس والغرامة."
+    },
+    {
+      "id": "term_civil_status",
+      "term": "الحالة المدنية",
+      "aliases": [
+        "ضابط الحالة المدنية",
+        "رسم الحالة المدنية"
+      ],
+      "categoryId": "documents",
+      "categoryLabel": "الوثائق والمدنية",
+      "french_term": "État civil",
+      "simple_explanation": "النظام الرسمي لتسجيل وقائع الولادة والزواج والوفاة للمواطنين بمكاتب الجماعات الترابية والمقاطعات داخل الآجال القانونية.",
+      "darija_explanation": "المصلحة الرسمية فالمقاطعة ولا الجماعة فين كيتقيدو الولادات والوفيات وكيخرجو منها عقود الازدياد والدفتر العائلي. وخاص التصريح بالولادة فظرف 30 يوم اللولة.",
+      "relatedArticleIds": [
+        "art_nat_civil_16",
+        "art_nat_civil_34"
+      ],
+      "definition": "النظام الرسمي لتسجيل وقائع الولادة والزواج والوفاة للمواطنين بمكاتب الجماعات الترابية والمقاطعات داخل الآجال القانونية."
+    }
+  ],
+  "quickSituations": [
+    {
+      "id": "sit_fired",
+      "label": "فُصلت من العمل",
+      "query": "فُصلت من العمل فجأة بدون سبب أو مسطرة استماع، ما هي حقوقي؟",
+      "categoryId": "cat_labor",
+      "whatToDocument": "احتفظ بعقد العمل، بيانات الأجر (Bulletins de paie)، رسائل التبليغ أو محضر الاستماع، وأي مراسلات تثبت قرار الفصل.",
+      "deadlines": "مسطرة الاستماع تكون خلال 8 أيام من التبين من الخطأ؛ ويجب اللجوء لمفتش الشغل أو القضاء داخل الآجال القانونية (تقادم الحقوق الشغلية سنتان).",
+      "authority": "مفتشية الشغل لإجراء الصلح التمهيدي، ثم المحكمة الابتدائية (القسم الاجتماعي) عند تعذر الصلح.",
+      "relatedArticleIds": [
+        "art_labor_35",
+        "art_labor_41",
+        "art_labor_72"
+      ]
+    },
+    {
+      "id": "sit_salary",
+      "label": "تأخر راتبي",
+      "query": "تأخر راتبي الشهري ولم يدفعه المشغل في وقته، ماذا أفعل؟",
+      "categoryId": "cat_labor",
+      "whatToDocument": "اجمع كشوفات الحساب البنكي التي تُظهر توقف التحويل، عقد الشغل، ورسائل مطالبة المشغل بأداء الأجر.",
+      "deadlines": "الأجر يُدفع شهرياً على الأقل للمستخدمين ومرتين في الشهر للعمال؛ لا تتأخر عن تقديم شكاية فور تجاوز موعد الدفع المعتاد.",
+      "authority": "مفتش الشغل لتوجيه تنبيه للمشغل، ثم القضاء الاجتماعي (أو الاستعجالي) للمطالبة بالأجور المتأخرة.",
+      "relatedArticleIds": [
+        "art_labor_362",
+        "art_labor_72"
+      ]
+    },
+    {
+      "id": "sit_rent",
+      "label": "لديّ مشكل مع الكراء",
+      "query": "لدي مشكل مع الكراء أو الإفراغ أو استرجاع الضمان، كيف يحميني القانون؟",
+      "categoryId": "cat_realestate",
+      "whatToDocument": "عقد الكراء المكتوب، توصيلات أداء الكراء الشهرية، محضر تسليم المفاتيح أو معاينة مفوض قضائي عند وجود ضرر أو قطع للماء والكهرباء.",
+      "deadlines": "تُرد الضمانة خلال شهر واحد من الإفراغ؛ الزيادة في السومة لا تتم إلا كل 3 سنوات؛ وإشعار الإفراغ يمنح مهلة لا تقل عن شهرين.",
+      "authority": "المفوض القضائي للتبليغ والمعاينة، والمحكمة الابتدائية بمكان العقار (أو قاضي المستعجلات في الحالات الطارئة).",
+      "relatedArticleIds": [
+        "art_lease_3",
+        "art_lease_31",
+        "art_lease_45",
+        "art_civil_149"
+      ]
+    },
+    {
+      "id": "sit_accident",
+      "label": "تعرضت لحادث سير",
+      "query": "تعرضت لحادث سير وتضررت، ما هي حقوقي والإجراءات القانونية؟",
+      "categoryId": "cat_traffic",
+      "whatToDocument": "محضر الشرطة أو الدرك (في الحوادث الجسمانية) أو المعاينة الودية (Constat) في الحوادث المادية، الشهادة الطبية الأولية، وبيانات التأمين.",
+      "deadlines": "يجب إشعار شركة التأمين خلال 5 أيام من الحادثة، وتوثيق الشهادة الطبية فور وقوع الإصابة.",
+      "authority": "الأمن الوطني أو الدرك الملكي للمعاينة، شركة التأمين للتعويض، والمحكمة الابتدائية عند النزاع أو الفرار.",
+      "relatedArticleIds": [
+        "art_traffic_137",
+        "art_penal_432",
+        "art_penal_431"
+      ]
+    },
+    {
+      "id": "sit_defect",
+      "label": "اشتريت منتجًا معيبًا",
+      "query": "اشتريت منتجاً معيباً أو عبر الإنترنت وأريد استرجاعه أو إصلاحه",
+      "categoryId": "cat_consumer",
+      "whatToDocument": "فاتورة أو وصل الشراء، صور أو فيديو يوضح العيب، ورسائل التواصل مع البائع أو الموقع التجاري.",
+      "deadlines": "في الشراء عن بعد لديك 7 أيام للتراجع من تاريخ التسلم؛ وفي العيوب الخفية يحق لك المطالبة بالضمان القانوني دون تأخير.",
+      "authority": "مصلحة خدمة الزبناء أولاً كتابةً، ثم جمعيات حماية المستهلك أو المحكمة الابتدائية عند الرفض.",
+      "relatedArticleIds": [
+        "art_consumer_65",
+        "art_consumer_36",
+        "art_consumer_3"
+      ]
+    },
+    {
+      "id": "sit_divorce",
+      "label": "أريد معرفة حقوقي في الطلاق",
+      "query": "أريد معرفة حقوقي في الطلاق للشقاق والنفقة والحضانة",
+      "categoryId": "cat_family",
+      "whatToDocument": "عقد الزواج، عقود ازدياد الأطفال، ما يثبت دخل الزوج ومصاريف السكن والدراسة، وأي وثائق تتعلق بالنفقة أو الضرر.",
+      "deadlines": "تبت المحكمة في طلب النفقة خلال شهر واحد كأقصى أجل، وتُحسم مسطرة التطليق للشقاق عادة داخل 6 أشهر.",
+      "authority": "قسم قضاء الأسرة بالمحكمة الابتدائية لمقر الزوجية أو إقامة الزوجة.",
+      "relatedArticleIds": [
+        "art_family_94",
+        "art_family_84",
+        "art_family_166",
+        "art_family_189"
+      ]
+    },
+    {
+      "id": "sit_neighbor",
+      "label": "لديّ مشكل مع جاري",
+      "query": "لدي مشكل مع جاري بسبب الضجيج أو تسرب المياه أو ضرر الجوار",
+      "categoryId": "cat_realestate",
+      "whatToDocument": "صور وفيديوهات للضرر (تسرب، بناء، ضجيج)، ومحضر معاينة منجز من طرف مفوض قضائي لإثبات الواقعة مادياً.",
+      "deadlines": "في الأضرار الحالة والخطيرة (مثل تسرب المياه المستمر) يمكنك اللجوء فوراً لقاضي المستعجلات دون انتظار.",
+      "authority": "السلطة المحلية أو السانديك للصلح الودي، والمحكمة الابتدائية (قضاء المستعجلات أو طلب خبرة) لرفع الضرر والتعويض.",
+      "relatedArticleIds": [
+        "art_civil_149",
+        "art_civil_neighbor",
+        "art_civil_31"
+      ]
+    }
+  ],
+  "rightsInMinute": [
+    {
+      "id": "rim_1",
+      "categoryId": "cat_labor",
+      "categoryName": "الشغل",
+      "title": "الطرد المفاجئ بدون جلسة استماع باطل قانوناً",
+      "summary": "قبل أي فصل من العمل، يفرض القانون المغربي استدعاءك لمسطرة الاستماع خلال 8 أيام بحضور مندوب الأجراء.",
+      "articleId": "art_labor_35",
+      "readTime": "دقيقة واحدة"
+    },
+    {
+      "id": "rim_2",
+      "categoryId": "cat_consumer",
+      "categoryName": "المستهلك",
+      "title": "لك 7 أيام للتراجع عن أي شراء عبر الإنترنت",
+      "summary": "في البيع عن بُعد، يحق لك إرجاع المنتوج واسترداد ثمنه دون تقديم أي مبرر أو دفع غرامة.",
+      "articleId": "art_consumer_36",
+      "readTime": "دقيقة واحدة"
+    },
+    {
+      "id": "rim_3",
+      "categoryId": "cat_family",
+      "categoryName": "الأسرة",
+      "title": "النفقة تحكم فيها المحكمة في أجل أقصاه شهر",
+      "summary": "تشمل النفقة التغذية والسكن واللباس والعلاج والتعليم، ويُبت فيها بشكل مستعجل لحماية الأبناء.",
+      "articleId": "art_family_189",
+      "readTime": "دقيقة واحدة"
+    },
+    {
+      "id": "rim_4",
+      "categoryId": "cat_realestate",
+      "categoryName": "العقار والكراء",
+      "title": "الزيادة في الكراء مسموحة مرة واحدة كل 3 سنوات فقط",
+      "summary": "لا تتجاوز الزيادة القانونية 8% في السكن و10% في المهني، وضمانة الكراء لا تتعدى شهرين.",
+      "articleId": "art_lease_31",
+      "readTime": "دقيقة واحدة"
+    },
+    {
+      "id": "rim_5",
+      "categoryId": "cat_traffic",
+      "categoryName": "المرور",
+      "title": "يمكنك الاعتراض على مخالفة السير وطلب إحالتها للمحكمة",
+      "summary": "الدفع الفوري يمنح تخفيضاً خلال 15 يوماً، لكن في حال المنازعة يحق لك عدم الأداء الفوري وطلب التقاضي.",
+      "articleId": "art_traffic_184",
+      "readTime": "دقيقة واحدة"
+    },
+    {
+      "id": "rim_6",
+      "categoryId": "cat_business",
+      "categoryName": "الشركات والتجارة",
+      "title": "أجل أداء الفواتير التجارية لا يتجاوز 60 يوماً",
+      "summary": "يحمي القانون التجاري المقاولات بفرض غرامات تأخير على الفواتير غير المؤداة في وقتها.",
+      "articleId": "art_comm_payment",
+      "readTime": "دقيقة واحدة"
+    }
+  ],
+  "savedFolders": [
+    "عام",
+    "ملف العمل",
+    "ملف الكراء",
+    "ملف الأسرة",
+    "ملف المستهلك",
+    "ملف التجارة"
+  ],
+  "popularSuggestions": [
+    "الفصل التعسفي",
+    "تأخر الأجر",
+    "التطليق للشقاق",
+    "مراجعة السومة الكرائية",
+    "نظام النقط رخصة السياقة",
+    "حق التراجع 7 أيام",
+    "الشيك بدون رصيد",
+    "تأسيس شركة SARL",
+    "الجنسية المغربية",
+    "licenciement"
+  ],
+  "disclaimerAr": "هذه معلومات قانونية عامة وليست استشارة قانونية فردية",
+  "insufficientInfoAr": "لم أجد نصًا رسميًا كافيًا للإجابة بدقة. يرجى استشارة محامٍ أو جهة مختصة.",
+  "lastCorpusReviewDate": "2025-02-15"
+}

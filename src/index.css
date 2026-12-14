@@ -1,0 +1,205 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-brand: 'Aref Ruqaa', 'Almarai', serif;
+    --font-heading: 'Inter', 'Almarai', sans-serif;
+    --font-legal: 'Inter', 'Cairo', sans-serif;
+    --font-ui: 'Inter', 'Tajawal', sans-serif;
+    --font-latin: 'Inter', sans-serif;
+
+    /* Default: متوسط (Medium) */
+    --fs-prose: 17px;
+    --fs-legal: 18px;
+    --fs-btn: 16px;
+    --lh-prose: 1.68;
+    --lh-legal: 1.75;
+  }
+
+  :root[data-font-scale='small'] {
+    --fs-prose: 16px;
+    --fs-legal: 17px;
+    --lh-prose: 1.62;
+    --lh-legal: 1.68;
+  }
+
+  :root[data-font-scale='medium'] {
+    --fs-prose: 17px;
+    --fs-legal: 18px;
+    --lh-prose: 1.68;
+    --lh-legal: 1.75;
+  }
+
+  :root[data-font-scale='large'] {
+    --fs-prose: 18px;
+    --fs-legal: 19px;
+    --lh-prose: 1.75;
+    --lh-legal: 1.8;
+  }
+
+  html {
+    font-family: var(--font-ui);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-ui);
+    letter-spacing: 0;
+  }
+
+  /* Page & section titles use Almarai */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    letter-spacing: 0;
+  }
+
+  /* UI controls & menus use Tajawal */
+  button,
+  nav,
+  input,
+  textarea,
+  select,
+  label {
+    font-family: var(--font-ui);
+    letter-spacing: 0;
+  }
+
+  /* Body prose defaults to Cairo with comfortable line-height */
+  p,
+  li,
+  blockquote {
+    font-family: var(--font-legal);
+    letter-spacing: 0;
+  }
+
+  /* Preserve cursive Arabic glyph joining in dark mode (zero letter-spacing on Arabic) */
+  .dark body {
+    color: #E2E8F0;
+    background-color: #071124;
+  }
+
+  .dark p,
+  .dark h1,
+  .dark h2,
+  .dark h3,
+  .dark h4,
+  .dark span,
+  .dark button {
+    letter-spacing: 0;
+  }
+
+  [dir="ltr"] {
+    font-family: var(--font-latin);
+  }
+}
+
+/* Semantic Typography Role Utilities */
+.font-brand {
+  font-family: var(--font-brand);
+  letter-spacing: 0;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: 0;
+}
+
+.font-legal {
+  font-family: var(--font-legal);
+  font-size: var(--fs-legal);
+  line-height: var(--lh-legal);
+  letter-spacing: 0;
+}
+
+.font-prose {
+  font-family: var(--font-legal);
+  font-size: var(--fs-prose);
+  line-height: var(--lh-prose);
+  letter-spacing: 0;
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+  letter-spacing: 0;
+}
+
+.font-btn {
+  font-family: var(--font-ui);
+  font-size: var(--fs-btn);
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.font-latin {
+  font-family: var(--font-latin);
+}
+
+.tabular-nums {
+  font-family: var(--font-latin);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom subtle scrollbar hiding for horizontal chips & carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes gentle-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+@keyframes gentle-pop {
+  0% { transform: scale(0.96); }
+  50% { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}
+
+@keyframes card-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gentle-shake {
+  animation: gentle-shake 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-gentle-pop {
+  animation: gentle-pop 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-card-in {
+  animation: card-fade-in 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

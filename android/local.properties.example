@@ -1,0 +1,5 @@
+# Copy to local.properties (gitignored) and set your environment paths/values
+sdk.dir=/path/to/Android/Sdk
+QANOUNI_API_BASE_URL=https://ais-pre-ogodqm6sxmta3e7q5x7dxi-763480667033.europe-west2.run.app
+QANOUNI_FIRESTORE_DATABASE_ID=ai-studio-7ecdf663-affa-4306-bda8-98b21e5a841b
+QANOUNI_GOOGLE_WEB_CLIENT_ID=YOUR_WEB_OAUTH_CLIENT_ID

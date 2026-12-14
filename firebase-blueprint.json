@@ -1,0 +1,216 @@
+{
+  "entities": {
+    "Category": {
+      "title": "Category",
+      "description": "Moroccan legal domain category (e.g., Labor, Family, Real Estate).",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name_ar": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "name_fr": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "slug": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-z0-9\\-]+$" },
+        "icon": { "type": "string", "minLength": 1, "maxLength": 50 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 500 }
+      },
+      "required": ["id", "name_ar", "name_fr", "slug", "icon", "description"]
+    },
+    "Law": {
+      "title": "Law",
+      "description": "A Moroccan legal code or statute.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title_ar": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "title_fr": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "category_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "summary_ar": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "summary_fr": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "official_reference": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "official_source_url": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "publication_date": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "last_updated_at": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "status": { "type": "string", "enum": ["active", "amended", "repealed"] },
+        "language": { "type": "string", "minLength": 2, "maxLength": 20 }
+      },
+      "required": [
+        "id",
+        "title_ar",
+        "title_fr",
+        "category_id",
+        "summary_ar",
+        "summary_fr",
+        "official_reference",
+        "official_source_url",
+        "publication_date",
+        "last_updated_at",
+        "status",
+        "language"
+      ]
+    },
+    "Article": {
+      "title": "Article",
+      "description": "An individual legal article belonging to a Moroccan law.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "law_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "section_title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "article_number": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "original_text": { "type": "string", "minLength": 1, "maxLength": 10000 },
+        "simple_explanation": { "type": "string", "minLength": 1, "maxLength": 5000 },
+        "darija_explanation": { "type": "string", "minLength": 1, "maxLength": 5000 },
+        "source_url": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "official_reference": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "publication_date": { "type": "string", "minLength": 4, "maxLength": 40 }
+      },
+      "required": [
+        "id",
+        "law_id",
+        "article_number",
+        "title",
+        "original_text",
+        "simple_explanation",
+        "darija_explanation",
+        "source_url",
+        "official_reference",
+        "publication_date"
+      ]
+    },
+    "LawVersion": {
+      "title": "LawVersion",
+      "description": "Archived previous version of a Moroccan law or article after an official amendment.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "law_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "article_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "article_number": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "version_label": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "change_summary": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "previous_text": { "type": "string", "minLength": 1, "maxLength": 10000 },
+        "new_text": { "type": "string", "minLength": 1, "maxLength": 10000 },
+        "official_reference": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "archived_at": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "source_url": { "type": "string", "minLength": 1, "maxLength": 500 }
+      },
+      "required": [
+        "id",
+        "law_id",
+        "version_label",
+        "change_summary",
+        "previous_text",
+        "new_text",
+        "official_reference",
+        "archived_at",
+        "source_url"
+      ]
+    },
+    "SavedArticle": {
+      "title": "SavedArticle",
+      "description": "A user bookmark for a legal article with optional personal folder and note.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "user_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "article_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "folder": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "note": { "type": "string", "minLength": 0, "maxLength": 1000 },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "user_id", "article_id", "created_at"]
+    },
+    "FollowedLaw": {
+      "title": "FollowedLaw",
+      "description": "A law followed by a user in their legal profile.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "user_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "law_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "user_id", "law_id", "created_at"]
+    },
+    "LegalUpdate": {
+      "title": "LegalUpdate",
+      "description": "Official legal update or amendment notice.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "law_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "change_summary": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "published_at": { "type": "string", "minLength": 4, "maxLength": 40 },
+        "source_url": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "importance": { "type": "string", "enum": ["major", "minor"] }
+      },
+      "required": ["id", "law_id", "title", "change_summary", "published_at", "source_url"]
+    },
+    "AssistantConversation": {
+      "title": "AssistantConversation",
+      "description": "User conversation thread with the smart legal assistant.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "user_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "user_id", "created_at"]
+    },
+    "AssistantMessage": {
+      "title": "AssistantMessage",
+      "description": "A message within an assistant conversation.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "conversation_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "user_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "role": { "type": "string", "enum": ["user", "assistant"] },
+        "content": { "type": "string", "minLength": 1, "maxLength": 15000 },
+        "cited_article_ids": { "type": "array", "description": "List of referenced article IDs (max 15)." },
+        "created_at": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "conversation_id", "user_id", "role", "content", "cited_article_ids", "created_at"]
+    }
+  },
+  "firestore": {
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Public read-only Moroccan legal categories; writable by admins."
+    },
+    "/laws/{lawId}": {
+      "schema": { "$ref": "#/entities/Law" },
+      "description": "Public read-only Moroccan laws; writable by admins."
+    },
+    "/articles/{articleId}": {
+      "schema": { "$ref": "#/entities/Article" },
+      "description": "Public read-only Moroccan legal articles; writable by admins."
+    },
+    "/law_versions/{versionId}": {
+      "schema": { "$ref": "#/entities/LawVersion" },
+      "description": "Public read-only archived previous versions of amended Moroccan laws/articles; writable by admins."
+    },
+    "/legal_updates/{updateId}": {
+      "schema": { "$ref": "#/entities/LegalUpdate" },
+      "description": "Public read-only legal updates; writable by admins."
+    },
+    "/saved_articles/{savedId}": {
+      "schema": { "$ref": "#/entities/SavedArticle" },
+      "description": "Private user-owned saved legal articles."
+    },
+    "/followed_laws/{followId}": {
+      "schema": { "$ref": "#/entities/FollowedLaw" },
+      "description": "Private user-owned followed laws."
+    },
+    "/assistant_conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/AssistantConversation" },
+      "description": "Private user-owned assistant conversations."
+    },
+    "/assistant_messages/{messageId}": {
+      "schema": { "$ref": "#/entities/AssistantMessage" },
+      "description": "Private user-owned assistant messages linked to a conversation."
+    }
+  }
+}
